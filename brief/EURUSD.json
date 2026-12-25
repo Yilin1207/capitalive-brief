@@ -1,6 +1,6 @@
 {
- "published_at": "2026-12-24T19:31:06.202Z",
- "requested_at": "2026-12-24T19:29:18.492Z",
+ "published_at": "2026-12-25T01:17:01.593Z",
+ "requested_at": "2026-12-25T01:15:14.963Z",
  "source": "https://capitalive.vercel.app/api/brief?symbols=NAS100%2CEU50%2CEURUSD%2CJP225%2CUK100%2CGER40&latest=12&include_h1=1",
  "brief": {
   "schema_version": "pa-brief-v1",
@@ -26,41 +26,41 @@
   "status": "PARTIAL",
   "data_quality": "PARTIAL",
   "observations_available": true,
-  "generated_at": "2026-12-24T19:30:00.091Z",
-  "as_of": "2026-12-24T19:29:54.905Z",
-  "expires_at": "2026-12-24T19:32:00.021Z",
-  "snapshot_sha256": "24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
+  "generated_at": "2026-12-25T01:16:03.582Z",
+  "as_of": "2026-12-25T01:15:49.795Z",
+  "expires_at": "2026-12-25T01:18:03.582Z",
+  "snapshot_sha256": "a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
   "source": {
    "provider": "Capital.com",
    "environment": "demo",
    "analysis_schema": "pa-engine-v6",
    "price_side": "bid",
    "engine_commit": "fec2187402de8c4d5f43bca45b30573eefeb3f75",
-   "evidence_sha256": "24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
+   "evidence_sha256": "a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
    "demo_live_equivalence": "NOT_ESTABLISHED",
    "full_ohlc_published": false
   },
   "quote": {
-   "bid": 1.07065,
-   "ask": 1.07072,
-   "spread": 0.00006999999999979245,
-   "provider_timestamp": "2026-12-24T19:30:00.021Z",
-   "retrieved_at": "2026-12-24T19:30:00.080Z",
-   "source_type": "WEBSOCKET",
-   "market_status": "TRADEABLE",
-   "provider_age_seconds": 0.07,
-   "fresh": true,
+   "bid": 1.07026,
+   "ask": 1.07033,
+   "spread": 0.0000700000000000145,
+   "provider_timestamp": "2026-12-24T21:59:49.364Z",
+   "retrieved_at": "2026-12-25T01:16:03.581Z",
+   "source_type": "REST",
+   "market_status": "CLOSED",
+   "provider_age_seconds": 11774.218,
+   "fresh": false,
    "used_as_closed_evidence": false
   },
   "freshness": {
-   "quote_status": "FRESH",
-   "quote_retrieved_at": "2026-12-24T19:30:00.080Z",
+   "quote_status": "MARKET_CLOSED",
+   "quote_retrieved_at": "2026-12-25T01:16:03.581Z",
    "data_quality": "PARTIAL",
    "stale_reasons": [],
    "quote_max_seconds": 120,
    "h4_max_delay_seconds": 600,
    "h4_delay_seconds": 0,
-   "source_age_seconds": 5.186,
+   "source_age_seconds": 13.787,
    "delivery_max_seconds": 120
   },
   "warnings": [
@@ -68,15 +68,15 @@
    "GAP_BOUNDARY_NO_PATTERN_STITCHING"
   ],
   "reference": {
-   "price": 1.07084,
-   "at": "2026-12-24T18:00:00.000Z",
+   "price": 1.07026,
+   "at": "2026-12-24T22:00:00.000Z",
    "basis": "LAST_CLOSED_H4_CLOSE"
   },
   "atr_d1": {
-   "value": 0.0070585714,
+   "value": 0.0068814286,
    "period": 14,
    "basis": "D1_CLOSED_TRUE_RANGE_MEAN",
-   "through": "2026-12-23T22:00:00.000Z",
+   "through": "2026-12-24T22:00:00.000Z",
    "use": "DISTANCE_UNIT_ONLY_NOT_A_THRESHOLD"
   },
   "approach_config": {
@@ -119,235 +119,18 @@
    "fvg_bounds": "UNFILLED_REMAINDER"
   },
   "h1_execution": {
-   "status": "PARTIAL",
-   "as_of": "2026-12-24T19:29:54.905Z",
-   "symbol": "EURUSD",
-   "price_side": "bid",
-   "timeframe": "H1",
-   "provider": "Capital.com",
-   "grid": "utc",
-   "last_closed_at": "2026-12-24T19:00:00.000Z",
-   "warnings": [
-    "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
-    "GAP_BOUNDARY_NO_PATTERN_STITCHING"
-   ],
-   "window_start": "2026-12-24T07:00:00.000Z",
-   "last_closed_candles": [
-    {
-     "time": "2026-12-24T07:00:00.000Z",
-     "closed_at": "2026-12-24T08:00:00.000Z",
-     "open": 1.06852,
-     "high": 1.06914,
-     "low": 1.06837,
-     "close": 1.0687,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T08:00:00.000Z",
-     "closed_at": "2026-12-24T09:00:00.000Z",
-     "open": 1.06869,
-     "high": 1.06884,
-     "low": 1.06723,
-     "close": 1.0675,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T09:00:00.000Z",
-     "closed_at": "2026-12-24T10:00:00.000Z",
-     "open": 1.0675,
-     "high": 1.06835,
-     "low": 1.06729,
-     "close": 1.06817,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T10:00:00.000Z",
-     "closed_at": "2026-12-24T11:00:00.000Z",
-     "open": 1.06816,
-     "high": 1.06902,
-     "low": 1.06808,
-     "close": 1.06854,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T11:00:00.000Z",
-     "closed_at": "2026-12-24T12:00:00.000Z",
-     "open": 1.06853,
-     "high": 1.06915,
-     "low": 1.06819,
-     "close": 1.06906,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T12:00:00.000Z",
-     "closed_at": "2026-12-24T13:00:00.000Z",
-     "open": 1.06906,
-     "high": 1.06952,
-     "low": 1.06878,
-     "close": 1.06926,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T13:00:00.000Z",
-     "closed_at": "2026-12-24T14:00:00.000Z",
-     "open": 1.06926,
-     "high": 1.07025,
-     "low": 1.06914,
-     "close": 1.07014,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T14:00:00.000Z",
-     "closed_at": "2026-12-24T15:00:00.000Z",
-     "open": 1.07015,
-     "high": 1.07126,
-     "low": 1.06982,
-     "close": 1.07125,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T15:00:00.000Z",
-     "closed_at": "2026-12-24T16:00:00.000Z",
-     "open": 1.07124,
-     "high": 1.07173,
-     "low": 1.07021,
-     "close": 1.07026,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T16:00:00.000Z",
-     "closed_at": "2026-12-24T17:00:00.000Z",
-     "open": 1.07025,
-     "high": 1.07098,
-     "low": 1.07024,
-     "close": 1.07098,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T17:00:00.000Z",
-     "closed_at": "2026-12-24T18:00:00.000Z",
-     "open": 1.07098,
-     "high": 1.07119,
-     "low": 1.07061,
-     "close": 1.07084,
-     "segment": 2
-    },
-    {
-     "time": "2026-12-24T18:00:00.000Z",
-     "closed_at": "2026-12-24T19:00:00.000Z",
-     "open": 1.07085,
-     "high": 1.07115,
-     "low": 1.07046,
-     "close": 1.07087,
-     "segment": 2
-    }
-   ],
-   "fractals": [
-    {
-     "id": "EURUSD:H1:bid:FRACTAL:2026-12-24T08:00:00.000Z:3:high:2026-12-24T07:00:00.000Z",
-     "polarity": "high",
-     "price": 1.06914,
-     "pivot_at": "2026-12-24T07:00:00.000Z",
-     "confirmed_at": "2026-12-24T09:00:00.000Z",
-     "formed_after_dr_extreme": false,
-     "segment": 2,
-     "first_observed_raid_at": "2026-12-24T12:00:00.000Z"
-    },
-    {
-     "id": "EURUSD:H1:bid:FRACTAL:2026-12-24T09:00:00.000Z:3:low:2026-12-24T08:00:00.000Z",
-     "polarity": "low",
-     "price": 1.06723,
-     "pivot_at": "2026-12-24T08:00:00.000Z",
-     "confirmed_at": "2026-12-24T10:00:00.000Z",
-     "formed_after_dr_extreme": false,
-     "segment": 2,
-     "first_observed_raid_at": null
-    },
-    {
-     "id": "EURUSD:H1:bid:FRACTAL:2026-12-24T16:00:00.000Z:3:high:2026-12-24T15:00:00.000Z",
-     "polarity": "high",
-     "price": 1.07173,
-     "pivot_at": "2026-12-24T15:00:00.000Z",
-     "confirmed_at": "2026-12-24T17:00:00.000Z",
-     "formed_after_dr_extreme": false,
-     "segment": 2,
-     "first_observed_raid_at": null
-    },
-    {
-     "id": "EURUSD:H1:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T17:00:00.000Z",
-     "polarity": "high",
-     "price": 1.07119,
-     "pivot_at": "2026-12-24T17:00:00.000Z",
-     "confirmed_at": "2026-12-24T19:00:00.000Z",
-     "formed_after_dr_extreme": false,
-     "segment": 2,
-     "first_observed_raid_at": null
-    }
-   ],
-   "fvg": [
-    {
-     "id": "EURUSD:H1:bid:FVG:2026-12-24T09:00:00.000Z:",
-     "confirmed_at": "2026-12-24T10:00:00.000Z",
-     "polarity": "bearish",
-     "lower": 1.06835,
-     "upper": 1.06837,
-     "observed_fill_fraction": 1,
-     "remaining": null
-    },
-    {
-     "id": "EURUSD:H1:bid:FVG:2026-12-24T14:00:00.000Z:",
-     "confirmed_at": "2026-12-24T15:00:00.000Z",
-     "polarity": "bullish",
-     "lower": 1.06952,
-     "upper": 1.06982,
-     "observed_fill_fraction": 0,
-     "remaining": {
-      "lower": 1.06952,
-      "upper": 1.06982
-     }
-    }
-   ],
-   "new_fvg_count": {
-    "bullish": 1,
-    "bearish": 1
-   },
-   "approach": {
-    "through": "2026-12-24T19:00:00.000Z",
-    "closes": "RISING",
-    "bars_without_correction": 1,
-    "move": 0.00003,
-    "move_atr_d1": 0.0043,
-    "window_bars": 6,
-    "overlapping_body_pairs": 4,
-    "contracting_ranges": 0,
-    "nearest_level_on_path": null,
-    "flag": "NOT_EVALUATED",
-    "thresholds": "NEEDS_SPECIFICATION",
-    "window_start": "2026-12-24T13:00:00.000Z",
-    "mean_body": 0.0006416667,
-    "last_body": 0.00002,
-    "new_fvg_count": 1
-   },
+   "status": "STALE",
+   "reason": "H1_CLOSED_CANDLE_DELAY",
    "price_vs_h4_range": null,
-   "h4_range": null,
-   "idm_in_h4": {
-    "range_available": false,
-    "consumed_total": 0,
-    "pullback_extreme": null,
-    "pullback_side_known": false,
-    "selection": "UNRAIDED_H1_INSIDE_ACTIVE_H4_SORTED_BY_DISTANCE_TO_EQ",
-    "items": [],
-    "total": 0,
-    "omitted": 0
-   },
-   "snapshot_sha256": "d70ac48180744dae38e2e2ba786cb88a7338144c82728b7614db8538689ee012"
+   "last_closed_at": "2026-12-24T22:00:00.000Z",
+   "as_of": "2026-12-25T01:15:49.795Z"
   },
   "thesis_inputs": {
-   "as_of": "2026-12-24T19:29:54.905Z",
+   "as_of": "2026-12-25T01:15:49.795Z",
    "location": {
     "reference": {
-     "at": "2026-12-24T18:00:00.000Z",
-     "price": 1.07084,
+     "at": "2026-12-24T22:00:00.000Z",
+     "price": 1.07026,
      "basis": "LAST_CLOSED_H4_CLOSE"
     },
     "active_dr": {
@@ -365,8 +148,8 @@
        "confirmed_at": "2026-11-01T00:00:00.000Z",
        "near": 1.13364,
        "far": 1.15,
-       "distance_points": 628,
-       "distance_atr_d1": 8.8969844521,
+       "distance_points": 633.8,
+       "distance_atr_d1": 9.210296827,
        "state": "ACTIVE",
        "nested_in": [],
        "nested_in_omitted": 0
@@ -377,8 +160,8 @@
        "confirmed_at": "2025-05-01T00:00:00.000Z",
        "near": 1.06624,
        "far": 1.05286,
-       "distance_points": 46,
-       "distance_atr_d1": 0.6516899439,
+       "distance_points": 40.2,
+       "distance_atr_d1": 0.5841810231,
        "state": "ACTIVE",
        "nested_in": [],
        "nested_in_omitted": 0
@@ -391,8 +174,8 @@
        "confirmed_at": "2026-12-13T00:00:00.000Z",
        "near": 1.08114,
        "far": 1.08773,
-       "distance_points": 103,
-       "distance_atr_d1": 1.4592187875,
+       "distance_points": 108.8,
+       "distance_atr_d1": 1.5810670476,
        "state": "ACTIVE",
        "nested_in": [],
        "nested_in_omitted": 0
@@ -403,8 +186,8 @@
        "confirmed_at": "2025-03-16T00:00:00.000Z",
        "near": 1.06624,
        "far": 1.05286,
-       "distance_points": 46,
-       "distance_atr_d1": 0.6516899439,
+       "distance_points": 40.2,
+       "distance_atr_d1": 0.5841810231,
        "state": "ACTIVE",
        "nested_in": [
         "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:"
@@ -419,20 +202,20 @@
        "confirmed_at": "2026-12-23T22:00:00.000Z",
        "near": 1.07196,
        "far": 1.07196,
-       "distance_points": 11.2,
-       "distance_atr_d1": 0.1586723342,
+       "distance_points": 17,
+       "distance_atr_d1": 0.2470417262,
        "state": "ACTIVE",
        "nested_in": [],
        "nested_in_omitted": 0
       },
       "below": {
-       "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z",
-       "kind": "FRACTAL",
-       "confirmed_at": "2026-12-21T22:00:00.000Z",
-       "near": 1.06633,
-       "far": 1.06633,
-       "distance_points": 45.1,
-       "distance_atr_d1": 0.6389394885,
+       "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z",
+       "kind": "SNR_CLOSED_BREAK",
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "near": 1.07004,
+       "far": 1.06978,
+       "distance_points": 2.2,
+       "distance_atr_d1": 0.0319701057,
        "state": "ACTIVE",
        "nested_in": [],
        "nested_in_omitted": 0
@@ -440,13 +223,13 @@
      },
      "H4": {
       "above": {
-       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z",
+       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
        "kind": "FRACTAL",
-       "confirmed_at": "2026-12-22T18:00:00.000Z",
-       "near": 1.07196,
-       "far": 1.07196,
-       "distance_points": 11.2,
-       "distance_atr_d1": 0.1586723342,
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "near": 1.07173,
+       "far": 1.07173,
+       "distance_points": 14.7,
+       "distance_atr_d1": 0.2136184338,
        "state": "ACTIVE",
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
@@ -459,9 +242,9 @@
        "confirmed_at": "2026-12-24T18:00:00.000Z",
        "near": 1.07021,
        "far": 1.06951,
-       "distance_points": 6.3,
-       "distance_atr_d1": 0.089253188,
-       "state": "ACTIVE",
+       "distance_points": 0.5,
+       "distance_atr_d1": 0.0072659331,
+       "state": "TESTED",
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -484,22 +267,22 @@
      },
      "D1": {
       "origin": {
-       "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
-       "polarity": "high",
-       "price": 1.07196,
-       "at": "2026-12-21T22:00:00.000Z",
-       "confirmed_at": "2026-12-23T22:00:00.000Z"
+       "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+       "polarity": "low",
+       "price": 1.06634,
+       "at": "2026-12-22T22:00:00.000Z",
+       "confirmed_at": "2026-12-24T22:00:00.000Z"
       },
-      "extreme": 1.06634,
-      "extreme_at": "2026-12-23T22:00:00.000Z",
-      "midpoint": 1.06915
+      "extreme": 1.07173,
+      "extreme_at": "2026-12-24T22:00:00.000Z",
+      "midpoint": 1.069035
      }
     },
     "atr_d1": {
-     "value": 0.0070585714,
+     "value": 0.0068814286,
      "period": 14,
      "basis": "D1_CLOSED_TRUE_RANGE_MEAN",
-     "through": "2026-12-23T22:00:00.000Z",
+     "through": "2026-12-24T22:00:00.000Z",
      "use": "DISTANCE_UNIT_ONLY_NOT_A_THRESHOLD"
     },
     "distance_unit": {
@@ -607,6 +390,19 @@
      "D1": {
       "items": [
        {
+        "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+        "polarity": "high",
+        "price": 1.07173,
+        "confirmed_at": "2026-12-24T22:00:00.000Z",
+        "tf_relation": "X-1",
+        "inside_active_dr": false,
+        "inside_kl": [
+         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
+        ],
+        "inside_kl_omitted": 0,
+        "state": "ACTIVE"
+       },
+       {
         "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z",
         "polarity": "low",
         "price": 1.06723,
@@ -631,23 +427,10 @@
         ],
         "inside_kl_omitted": 0,
         "state": "CONSUMED"
-       },
-       {
-        "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z",
-        "polarity": "high",
-        "price": 1.07196,
-        "confirmed_at": "2026-12-22T18:00:00.000Z",
-        "tf_relation": "X-1",
-        "inside_active_dr": false,
-        "inside_kl": [
-         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
-        ],
-        "inside_kl_omitted": 0,
-        "state": "ACTIVE"
        }
       ],
-      "total": 8,
-      "omitted": 5
+      "total": 9,
+      "omitted": 6
      },
      "H4": {
       "items": [],
@@ -671,18 +454,18 @@
       "confirmed_at": "2026-11-15T00:00:00.000Z"
      },
      "D1": {
-      "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
-      "polarity": "high",
-      "price": 1.07196,
-      "at": "2026-12-21T22:00:00.000Z",
-      "confirmed_at": "2026-12-23T22:00:00.000Z"
+      "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+      "polarity": "low",
+      "price": 1.06634,
+      "at": "2026-12-22T22:00:00.000Z",
+      "confirmed_at": "2026-12-24T22:00:00.000Z"
      },
      "H4": {
-      "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z",
-      "polarity": "low",
-      "price": 1.06723,
-      "at": "2026-12-24T06:00:00.000Z",
-      "confirmed_at": "2026-12-24T14:00:00.000Z"
+      "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+      "polarity": "high",
+      "price": 1.07173,
+      "at": "2026-12-24T14:00:00.000Z",
+      "confirmed_at": "2026-12-24T22:00:00.000Z"
      }
     },
     "obstacles": {
@@ -693,8 +476,8 @@
        "confirmed_at": "2026-12-01T00:00:00.000Z",
        "near": 1.128755,
        "far": 1.128755,
-       "distance_points": 579.15,
-       "distance_atr_d1": 8.204918066
+       "distance_points": 584.95,
+       "distance_atr_d1": 8.5004151609
       },
       "below": {
        "id": "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
@@ -702,8 +485,8 @@
        "confirmed_at": "2025-05-01T00:00:00.000Z",
        "near": 1.06624,
        "far": 1.05286,
-       "distance_points": 46,
-       "distance_atr_d1": 0.6516899439
+       "distance_points": 40.2,
+       "distance_atr_d1": 0.5841810231
       }
      },
      "W1": {
@@ -713,8 +496,8 @@
        "confirmed_at": "2026-12-06T00:00:00.000Z",
        "near": 1.09398,
        "far": 1.09529,
-       "distance_points": 231.4,
-       "distance_atr_d1": 3.2782837615
+       "distance_points": 237.2,
+       "distance_atr_d1": 3.4469586737
       },
       "below": {
        "id": "EURUSD:W1:bid:FVG:2025-03-09T00:00:00.000Z:",
@@ -722,8 +505,8 @@
        "confirmed_at": "2025-03-16T00:00:00.000Z",
        "near": 1.06624,
        "far": 1.05286,
-       "distance_points": 46,
-       "distance_atr_d1": 0.6516899439
+       "distance_points": 40.2,
+       "distance_atr_d1": 0.5841810231
       }
      },
      "D1": {
@@ -733,28 +516,28 @@
        "confirmed_at": "2026-12-23T22:00:00.000Z",
        "near": 1.07196,
        "far": 1.07196,
-       "distance_points": 11.2,
-       "distance_atr_d1": 0.1586723342
+       "distance_points": 17,
+       "distance_atr_d1": 0.2470417262
       },
       "below": {
-       "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
+       "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
        "kind": "IMPULSE_0_5",
-       "confirmed_at": "2026-12-23T22:00:00.000Z",
-       "near": 1.06915,
-       "far": 1.06915,
-       "distance_points": 16.9,
-       "distance_atr_d1": 0.2394252185
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "near": 1.069035,
+       "far": 1.069035,
+       "distance_points": 12.25,
+       "distance_atr_d1": 0.1780153615
       }
      },
      "H4": {
       "above": {
-       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z",
-       "kind": "FRACTAL",
-       "confirmed_at": "2026-12-22T18:00:00.000Z",
-       "near": 1.07196,
-       "far": 1.07196,
-       "distance_points": 11.2,
-       "distance_atr_d1": 0.1586723342
+       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+       "kind": "IMPULSE_0_5",
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "near": 1.070885,
+       "far": 1.070885,
+       "distance_points": 6.25,
+       "distance_atr_d1": 0.090824164
       },
       "below": {
        "id": "EURUSD:H4:bid:FVG:2026-12-24T14:00:00.000Z:",
@@ -762,8 +545,8 @@
        "confirmed_at": "2026-12-24T18:00:00.000Z",
        "near": 1.06982,
        "far": 1.06914,
-       "distance_points": 10.2,
-       "distance_atr_d1": 0.1445051615
+       "distance_points": 4.4,
+       "distance_atr_d1": 0.0639402115
       }
      }
     }
@@ -772,8 +555,8 @@
     "window_bars": 10,
     "thresholds": "NEEDS_SPECIFICATION",
     "D1": {
-     "from": "2026-12-09T22:00:00.000Z",
-     "through": "2026-12-23T22:00:00.000Z",
+     "from": "2026-12-10T22:00:00.000Z",
+     "through": "2026-12-24T22:00:00.000Z",
      "bars": 10,
      "move_direction": "bearish",
      "new_fvg_count": {
@@ -783,19 +566,19 @@
       "against_move": 0
      },
      "avg_body_atr": {
-      "last5": 0.500101,
-      "prev5": 0.84238
+      "last5": 0.420262,
+      "prev5": 0.662944
      },
      "overlap_ratio": 1,
-     "fractals_formed": 6,
+     "fractals_formed": 7,
      "bars_without_correction": 1,
      "last_swing": {
-      "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
-      "price": 1.07196,
-      "polarity": "high",
-      "confirmed_at": "2026-12-23T22:00:00.000Z"
+      "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+      "price": 1.06634,
+      "polarity": "low",
+      "confirmed_at": "2026-12-24T22:00:00.000Z"
      },
-     "move_atr": 0.613439
+     "move_atr": 0.569649
     },
     "W1": {
      "from": "2026-10-11T00:00:00.000Z",
@@ -809,8 +592,8 @@
       "against_move": 0
      },
      "avg_body_atr": {
-      "last5": 0.983485,
-      "prev5": 0.686825
+      "last5": 1.008802,
+      "prev5": 0.704505
      },
      "overlap_ratio": 0.333333,
      "fractals_formed": 3,
@@ -821,7 +604,7 @@
       "polarity": "high",
       "confirmed_at": "2026-11-15T00:00:00.000Z"
      },
-     "move_atr": 8.598057
+     "move_atr": 8.81939
     }
    },
    "opposite_side": {
@@ -829,8 +612,19 @@
     "per_list_limit": 3,
     "D1": {
      "kl_events": {
-      "total": 20,
+      "total": 18,
       "items": [
+       {
+        "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z",
+        "tf": "D1",
+        "level_tf": "D1",
+        "level_kind": "SNR_CLOSED_BREAK",
+        "from": "below",
+        "type": "TOUCH",
+        "at": "2026-12-24T22:00:00.000Z",
+        "lower": 1.06667,
+        "upper": 1.07593
+       },
        {
         "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z",
         "tf": "D1",
@@ -850,17 +644,6 @@
         "from": "below",
         "type": "TOUCH",
         "at": "2026-12-22T22:00:00.000Z",
-        "lower": 1.06667,
-        "upper": 1.07593
-       },
-       {
-        "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z",
-        "tf": "D1",
-        "level_tf": "D1",
-        "level_kind": "SNR_CLOSED_BREAK",
-        "from": "below",
-        "type": "TOUCH",
-        "at": "2026-12-21T22:00:00.000Z",
         "lower": 1.06667,
         "upper": 1.07593
        }
@@ -899,8 +682,16 @@
       ]
      },
      "new_snr": {
-      "total": 5,
+      "total": 4,
       "items": [
+       {
+        "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z",
+        "tf": "D1",
+        "at": "2026-12-24T22:00:00.000Z",
+        "side": "SUPPORT",
+        "after_kl_delivery": false,
+        "context_count": 1
+       },
        {
         "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z",
         "tf": "D1",
@@ -916,20 +707,20 @@
         "side": "RESISTANCE",
         "after_kl_delivery": false,
         "context_count": 1
-       },
-       {
-        "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-13T22:00:00.000Z:2026-12-09T22:00:00.000Z",
-        "tf": "D1",
-        "at": "2026-12-14T22:00:00.000Z",
-        "side": "RESISTANCE",
-        "after_kl_delivery": false,
-        "context_count": 1
        }
       ]
      },
      "new_fractal3": {
-      "total": 6,
+      "total": 7,
       "items": [
+       {
+        "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+        "tf": "D1",
+        "at": "2026-12-24T22:00:00.000Z",
+        "polarity": "low",
+        "price": 1.06634,
+        "strong": false
+       },
        {
         "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
         "tf": "D1",
@@ -944,14 +735,6 @@
         "at": "2026-12-21T22:00:00.000Z",
         "polarity": "high",
         "price": 1.07455,
-        "strong": false
-       },
-       {
-        "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z",
-        "tf": "D1",
-        "at": "2026-12-21T22:00:00.000Z",
-        "polarity": "low",
-        "price": 1.06633,
         "strong": false
        }
       ]
@@ -1063,8 +846,8 @@
     },
     "strong_near_price": {
      "reference": {
-      "price": 1.07084,
-      "at": "2026-12-24T18:00:00.000Z"
+      "price": 1.07026,
+      "at": "2026-12-24T22:00:00.000Z"
      },
      "total": 4,
      "items": [
@@ -1083,8 +866,8 @@
         "EURUSD:D1:bid:RB_TWO_CANDLE:2026-11-04T22:00:00.000Z:EURUSD:D1:bid:FRACTAL:2026-10-18T21:00:00.000Z:3:high:2026-10-15T21:00:00.000Z"
        ],
        "price": 1.1273,
-       "distance": 0.05646,
-       "distance_atr_d1": 7.998786
+       "distance": 0.05704,
+       "distance_atr_d1": 8.288977
       },
       {
        "id": "EURUSD:D1:bid:FRACTAL:2026-09-09T21:00:00.000Z:3:high:2026-09-08T21:00:00.000Z",
@@ -1101,8 +884,8 @@
         "EURUSD:D1:bid:RB_TWO_CANDLE:2026-09-09T21:00:00.000Z:EURUSD:D1:bid:FRACTAL:2026-09-03T21:00:00.000Z:3:high:2026-09-02T21:00:00.000Z"
        ],
        "price": 1.16541,
-       "distance": 0.09457,
-       "distance_atr_d1": 13.397895
+       "distance": 0.09515,
+       "distance_atr_d1": 13.827071
       },
       {
        "id": "EURUSD:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:high:2026-08-16T00:00:00.000Z",
@@ -1119,8 +902,8 @@
         "EURUSD:W1:bid:RB_TWO_CANDLE:2026-08-23T00:00:00.000Z:EURUSD:W1:bid:FRACTAL:2026-05-31T00:00:00.000Z:3:high:2026-05-24T00:00:00.000Z"
        ],
        "price": 1.17115,
-       "distance": 0.10031,
-       "distance_atr_d1": 14.211091
+       "distance": 0.10089,
+       "distance_atr_d1": 14.6612
       }
      ]
     }
@@ -1264,12 +1047,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.02727,
+       "distance": 0.02785,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-04-01T00:00:00.000Z:3:high:2024-03-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-04-01T00:00:00.000Z:3:high:2024-03-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 3.8634,
+       "distance_atr_d1": 4.0471,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1305,12 +1088,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.03245,
+       "distance": 0.03303,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-03-01T00:00:00.000Z:3:high:2023-02-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-03-01T00:00:00.000Z:3:high:2023-02-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 4.5972,
+       "distance_atr_d1": 4.7999,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1346,12 +1129,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.03868,
+       "distance": 0.03926,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-05-01T00:00:00.000Z:3:high:2023-04-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-05-01T00:00:00.000Z:3:high:2023-04-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 5.4799,
+       "distance_atr_d1": 5.7052,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1387,12 +1170,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.04309,
+       "distance": 0.04367,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-01-01T00:00:00.000Z:3:high:2023-12-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-01-01T00:00:00.000Z:3:high:2023-12-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 6.1046,
+       "distance_atr_d1": 6.3461,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1428,12 +1211,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.05053,
+       "distance": 0.05111,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-10-01T00:00:00.000Z:3:high:2024-09-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-10-01T00:00:00.000Z:3:high:2024-09-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 7.1587,
+       "distance_atr_d1": 7.4272,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1471,12 +1254,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00136,
+       "distance": 0.00078,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-03-01T00:00:00.000Z:3:low:2024-02-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-03-01T00:00:00.000Z:3:low:2024-02-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.1927,
+       "distance_atr_d1": 0.1133,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1488,14 +1271,14 @@
         },
         "last": [
          {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-24T22:00:00.000Z"
+         },
+         {
           "tf": "H4",
           "type": "ACCEPTANCE",
           "at": "2026-12-24T14:00:00.000Z"
-         },
-         {
-          "tf": "D1",
-          "type": "ACCEPTANCE",
-          "at": "2026-12-23T22:00:00.000Z"
          }
         ]
        }
@@ -1512,12 +1295,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": "PARTIAL",
-       "distance": 0.0046,
+       "distance": 0.00402,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.6517,
+       "distance_atr_d1": 0.5842,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1553,12 +1336,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00734,
+       "distance": 0.00676,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-06-01T00:00:00.000Z:3:low:2023-05-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-06-01T00:00:00.000Z:3:low:2023-05-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 1.0399,
+       "distance_atr_d1": 0.9824,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1594,12 +1377,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.01073,
+       "distance": 0.01015,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-05-01T00:00:00.000Z:3:low:2024-04-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2024-05-01T00:00:00.000Z:3:low:2024-04-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 1.5201,
+       "distance_atr_d1": 1.475,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1635,12 +1418,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.01924,
+       "distance": 0.01866,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-04-01T00:00:00.000Z:3:low:2023-03-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2023-04-01T00:00:00.000Z:3:low:2023-03-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 2.7258,
+       "distance_atr_d1": 2.7116,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -1678,14 +1461,14 @@
      "closes": "FALLING",
      "bars_without_correction": 3,
      "move": 0.07355,
-     "move_atr_d1": 10.42,
+     "move_atr_d1": 10.6882,
      "window_bars": 6,
      "overlapping_body_pairs": 3,
      "contracting_ranges": 0,
      "nearest_level_on_path": {
       "id": "EURUSD:MN1:bid:FRACTAL:2024-03-01T00:00:00.000Z:3:low:2024-02-01T00:00:00.000Z",
       "kind": "FRACTAL",
-      "distance": 0.00136,
+      "distance": 0.00078,
       "at_price": false
      },
      "flag": "NOT_EVALUATED",
@@ -1797,7 +1580,7 @@
       "confirmed_at": "2026-03-01T00:00:00.000Z",
       "relation": "HH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-02-01T00:00:00.000Z:3:high:2026-01-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-02-01T00:00:00.000Z:3:high:2026-01-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:MN1:bid:FRACTAL:2026-02-01T00:00:00.000Z:3:low:2026-01-01T00:00:00.000Z",
@@ -1806,7 +1589,7 @@
       "confirmed_at": "2026-03-01T00:00:00.000Z",
       "relation": "HL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-02-01T00:00:00.000Z:3:low:2026-01-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-02-01T00:00:00.000Z:3:low:2026-01-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z",
@@ -1815,7 +1598,7 @@
       "confirmed_at": "2026-05-01T00:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:MN1:bid:FRACTAL:2026-05-01T00:00:00.000Z:3:high:2026-04-01T00:00:00.000Z",
@@ -1824,7 +1607,7 @@
       "confirmed_at": "2026-06-01T00:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-05-01T00:00:00.000Z:3:high:2026-04-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-05-01T00:00:00.000Z:3:high:2026-04-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:MN1:bid:FRACTAL:2026-07-01T00:00:00.000Z:3:low:2026-06-01T00:00:00.000Z",
@@ -1833,7 +1616,7 @@
       "confirmed_at": "2026-08-01T00:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-07-01T00:00:00.000Z:3:low:2026-06-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-07-01T00:00:00.000Z:3:low:2026-06-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
@@ -1842,7 +1625,7 @@
       "confirmed_at": "2026-10-01T00:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      }
     ],
     "findings_by_kind": {
@@ -1854,9 +1637,9 @@
      "FRACTAL_INSIDE_POI": 4
     },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
     }
    },
    "W1": {
@@ -1996,12 +1779,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00245,
+       "distance": 0.00303,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-03-30T00:00:00.000Z:3:low:2025-03-23T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-03-30T00:00:00.000Z:3:low:2025-03-23T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.3471,
+       "distance_atr_d1": 0.4403,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2037,12 +1820,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00526,
+       "distance": 0.00584,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-10-27T00:00:00.000Z:3:low:2024-10-20T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-10-27T00:00:00.000Z:3:low:2024-10-20T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.7452,
+       "distance_atr_d1": 0.8487,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2078,7 +1861,7 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.0103,
+       "distance": 0.01088,
        "contexts": [
         {
          "id": "EURUSD:MN1:bid:FVG:2024-11-01T00:00:00.000Z:",
@@ -2100,9 +1883,9 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:SNR_CLOSED_BREAK:2026-12-06T00:00:00.000Z:2025-03-16T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:SNR_CLOSED_BREAK:2026-12-06T00:00:00.000Z:2025-03-16T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 1.4592,
+       "distance_atr_d1": 1.5811,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2127,12 +1910,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.02285,
+       "distance": 0.02343,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-11-10T00:00:00.000Z:3:high:2024-11-03T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-11-10T00:00:00.000Z:3:high:2024-11-03T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 3.2372,
+       "distance_atr_d1": 3.4048,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2168,12 +1951,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": "UNTOUCHED",
-       "distance": 0.02314,
+       "distance": 0.02372,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FVG:2026-11-29T00:00:00.000Z:&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FVG:2026-11-29T00:00:00.000Z:&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 3.2783,
+       "distance_atr_d1": 3.447,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2200,12 +1983,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": "PARTIAL",
-       "distance": 0.0046,
+       "distance": 0.00402,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FVG:2025-03-09T00:00:00.000Z:&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FVG:2025-03-09T00:00:00.000Z:&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.6517,
+       "distance_atr_d1": 0.5842,
        "nested_in": [
         "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:"
        ],
@@ -2243,12 +2026,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00786,
+       "distance": 0.00728,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-12-08T00:00:00.000Z:3:high:2024-12-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2024-12-08T00:00:00.000Z:3:high:2024-12-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 1.1135,
+       "distance_atr_d1": 1.0579,
        "nested_in": [
         "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:"
        ],
@@ -2281,7 +2064,7 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.01337,
+       "distance": 0.01279,
        "contexts": [
         {
          "id": "EURUSD:MN1:bid:FVG:2022-12-01T00:00:00.000Z:",
@@ -2303,9 +2086,9 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:SNR_CLOSED_BREAK:2025-03-02T00:00:00.000Z:2024-11-24T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:SNR_CLOSED_BREAK:2025-03-02T00:00:00.000Z:2024-11-24T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 1.8942,
+       "distance_atr_d1": 1.8586,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2330,12 +2113,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.01754,
+       "distance": 0.01696,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-02-02T00:00:00.000Z:3:high:2025-01-26T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-02-02T00:00:00.000Z:3:high:2025-01-26T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 2.4849,
+       "distance_atr_d1": 2.4646,
        "nested_in": [
         "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:"
        ],
@@ -2368,12 +2151,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.01944,
+       "distance": 0.01886,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-02-16T00:00:00.000Z:3:high:2025-02-09T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2025-02-16T00:00:00.000Z:3:high:2025-02-09T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 2.7541,
+       "distance_atr_d1": 2.7407,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2411,14 +2194,14 @@
      "closes": "FALLING",
      "bars_without_correction": 9,
      "move": 0.05731,
-     "move_atr_d1": 8.1192,
+     "move_atr_d1": 8.3282,
      "window_bars": 6,
      "overlapping_body_pairs": 1,
      "contracting_ranges": 2,
      "nearest_level_on_path": {
       "id": "EURUSD:W1:bid:FVG:2025-03-09T00:00:00.000Z:",
       "kind": "FVG",
-      "distance": 0.0046,
+      "distance": 0.00402,
       "at_price": false
      },
      "flag": "NOT_EVALUATED",
@@ -2526,7 +2309,7 @@
       "confirmed_at": "2026-08-30T00:00:00.000Z",
       "relation": "HH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:high:2026-08-16T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:high:2026-08-16T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:W1:bid:FRACTAL:2026-09-06T00:00:00.000Z:3:low:2026-08-30T00:00:00.000Z",
@@ -2535,7 +2318,7 @@
       "confirmed_at": "2026-09-13T00:00:00.000Z",
       "relation": "HL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-09-06T00:00:00.000Z:3:low:2026-08-30T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-09-06T00:00:00.000Z:3:low:2026-08-30T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:W1:bid:FRACTAL:2026-09-13T00:00:00.000Z:3:high:2026-09-06T00:00:00.000Z",
@@ -2544,7 +2327,7 @@
       "confirmed_at": "2026-09-20T00:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-09-13T00:00:00.000Z:3:high:2026-09-06T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-09-13T00:00:00.000Z:3:high:2026-09-06T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:W1:bid:FRACTAL:2026-10-18T00:00:00.000Z:3:low:2026-10-11T00:00:00.000Z",
@@ -2553,7 +2336,7 @@
       "confirmed_at": "2026-10-25T00:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-10-18T00:00:00.000Z:3:low:2026-10-11T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-10-18T00:00:00.000Z:3:low:2026-10-11T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:W1:bid:FRACTAL:2026-11-01T00:00:00.000Z:3:low:2026-10-25T00:00:00.000Z",
@@ -2562,7 +2345,7 @@
       "confirmed_at": "2026-11-08T00:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-11-01T00:00:00.000Z:3:low:2026-10-25T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-11-01T00:00:00.000Z:3:low:2026-10-25T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:W1:bid:FRACTAL:2026-11-08T00:00:00.000Z:3:high:2026-11-01T00:00:00.000Z",
@@ -2571,7 +2354,7 @@
       "confirmed_at": "2026-11-15T00:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-11-08T00:00:00.000Z:3:high:2026-11-01T00:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:W1:bid:FRACTAL:2026-11-08T00:00:00.000Z:3:high:2026-11-01T00:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      }
     ],
     "findings_by_kind": {
@@ -2583,9 +2366,9 @@
      "FRACTAL_INSIDE_POI": 8
     },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
     }
    },
    "D1": {
@@ -2595,17 +2378,9 @@
     "warnings": [
      "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED"
     ],
-    "last_closed_at": "2026-12-23T22:00:00.000Z",
-    "closed_candles": 199,
+    "last_closed_at": "2026-12-24T22:00:00.000Z",
+    "closed_candles": 200,
     "last_closed_candles": [
-     {
-      "time": "2026-12-07T22:00:00.000Z",
-      "closed_at": "2026-12-08T22:00:00.000Z",
-      "open": 1.08701,
-      "high": 1.08769,
-      "low": 1.08352,
-      "close": 1.08634
-     },
      {
       "time": "2026-12-08T22:00:00.000Z",
       "closed_at": "2026-12-09T22:00:00.000Z",
@@ -2693,6 +2468,14 @@
       "high": 1.07031,
       "low": 1.06634,
       "close": 1.06763
+     },
+     {
+      "time": "2026-12-23T22:00:00.000Z",
+      "closed_at": "2026-12-24T22:00:00.000Z",
+      "open": 1.06755,
+      "high": 1.07173,
+      "low": 1.0672,
+      "close": 1.07026
      }
     ],
     "dealing_range": {
@@ -2705,8 +2488,8 @@
      "current": null,
      "current_h4_position": null,
      "reference": {
-      "price": 1.06763,
-      "at": "2026-12-23T22:00:00.000Z",
+      "price": 1.07026,
+      "at": "2026-12-24T22:00:00.000Z",
       "basis": "LAST_CLOSED_OWN_TF"
      },
      "premium_discount": null
@@ -2725,12 +2508,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00112,
+       "distance": 0.0017,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.1587,
+       "distance_atr_d1": 0.247,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2755,7 +2538,7 @@
        "state": "TESTED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00347,
+       "distance": 0.00405,
        "contexts": [
         {
          "id": "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
@@ -2768,9 +2551,9 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-15T22:00:00.000Z:2026-12-13T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-15T22:00:00.000Z:2026-12-13T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.4916,
+       "distance_atr_d1": 0.5885,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2806,12 +2589,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00371,
+       "distance": 0.00429,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.5256,
+       "distance_atr_d1": 0.6234,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2836,12 +2619,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00455,
+       "distance": 0.00513,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:low:2026-12-09T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:low:2026-12-09T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.6446,
+       "distance_atr_d1": 0.7455,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2877,7 +2660,7 @@
        "state": "TESTED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.0054,
+       "distance": 0.00598,
        "contexts": [
         {
          "id": "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
@@ -2890,9 +2673,9 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-13T22:00:00.000Z:2026-12-09T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-13T22:00:00.000Z:2026-12-09T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.765,
+       "distance_atr_d1": 0.869,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2919,6 +2702,66 @@
      ],
      "below": [
       {
+       "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z",
+       "ids": [
+        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 1.06978,
+       "upper": 1.07004,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.00022,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+       ],
+       "distance_atr_d1": 0.032,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      },
+      {
+       "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+       "ids": [
+        "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 1.06634,
+       "upper": 1.06634,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.00392,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+       ],
+       "distance_atr_d1": 0.5696,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      },
+      {
        "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z",
        "ids": [
         "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z"
@@ -2930,12 +2773,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00451,
+       "distance": 0.00393,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.6389,
+       "distance_atr_d1": 0.5711,
        "nested_in": [],
        "kl_events": {
         "bounds_basis": "ORIGINAL",
@@ -2960,12 +2803,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.0046,
+       "distance": 0.00402,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.6517,
+       "distance_atr_d1": 0.5842,
        "nested_in": [
         "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
         "EURUSD:W1:bid:FVG:2025-03-09T00:00:00.000Z:"
@@ -2998,7 +2841,7 @@
        "distance": 0,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
        "distance_atr_d1": 0,
        "nested_in": [],
@@ -3022,20 +2865,20 @@
      ],
      "eligible": {
       "above": 137,
-      "below": 2,
+      "below": 4,
       "at_price": 1
      },
      "omitted": 132
     },
     "approach": {
-     "through": "2026-12-23T22:00:00.000Z",
-     "closes": "FALLING",
+     "through": "2026-12-24T22:00:00.000Z",
+     "closes": "RISING",
      "bars_without_correction": 1,
-     "move": 0.00241,
-     "move_atr_d1": 0.3414,
+     "move": 0.00263,
+     "move_atr_d1": 0.3822,
      "window_bars": 6,
      "overlapping_body_pairs": 5,
-     "contracting_ranges": 3,
+     "contracting_ranges": 0,
      "nearest_level_on_path": {
       "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z",
       "kind": "SNR_CLOSED_BREAK",
@@ -3046,13 +2889,30 @@
      "thresholds": "NEEDS_SPECIFICATION"
     },
     "strong_fractals": {
-     "total": 85,
+     "total": 86,
      "by_flag": {
-      "VC_AT_FRACTAL": 79,
+      "VC_AT_FRACTAL": 80,
       "RAIDED_PRIOR_FRACTAL": 36,
       "BOTH": 30
      },
      "items": [
+      {
+       "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+       "price": 1.06634,
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-23T22:00:00.000Z:2026-12-21T22:00:00.000Z",
+         "lower": 1.06978,
+         "upper": 1.07004
+        }
+       ],
+       "raided_fractal_ids": []
+      },
       {
        "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z",
        "price": 1.07455,
@@ -3091,28 +2951,6 @@
         }
        ],
        "raided_fractal_ids": []
-      },
-      {
-       "id": "EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z",
-       "price": 1.06624,
-       "confirmed_at": "2026-12-17T22:00:00.000Z",
-       "state": "ACTIVE",
-       "flags": [
-        "VC_AT_FRACTAL"
-       ],
-       "vc": [
-        {
-         "id": "EURUSD:D1:bid:RB_TWO_CANDLE:2026-12-14T22:00:00.000Z:EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
-         "lower": 1.07431,
-         "upper": 1.07431
-        },
-        {
-         "id": "EURUSD:D1:bid:RB_TWO_CANDLE:2026-12-16T22:00:00.000Z:EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
-         "lower": 1.06667,
-         "upper": 1.06667
-        }
-       ],
-       "raided_fractal_ids": []
       }
      ],
      "significance": "NOT_EVALUATED"
@@ -3146,22 +2984,13 @@
     },
     "recent_fractals": [
      {
-      "id": "EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:high:2026-12-09T22:00:00.000Z",
-      "polarity": "high",
-      "price": 1.08975,
-      "confirmed_at": "2026-12-11T22:00:00.000Z",
-      "relation": "HH",
-      "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:high:2026-12-09T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
-     },
-     {
       "id": "EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:low:2026-12-09T22:00:00.000Z",
       "polarity": "low",
       "price": 1.07539,
       "confirmed_at": "2026-12-11T22:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:low:2026-12-09T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:low:2026-12-09T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z",
@@ -3170,7 +2999,7 @@
       "confirmed_at": "2026-12-17T22:00:00.000Z",
       "relation": "LL",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z",
@@ -3179,7 +3008,7 @@
       "confirmed_at": "2026-12-21T22:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:high:2026-12-17T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z",
@@ -3188,7 +3017,7 @@
       "confirmed_at": "2026-12-21T22:00:00.000Z",
       "relation": "HL",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-20T22:00:00.000Z:3:low:2026-12-17T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
@@ -3197,22 +3026,31 @@
       "confirmed_at": "2026-12-23T22:00:00.000Z",
       "relation": "LH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-22T22:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     },
+     {
+      "id": "EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z",
+      "polarity": "low",
+      "price": 1.06634,
+      "confirmed_at": "2026-12-24T22:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:D1:bid:FRACTAL:2026-12-23T22:00:00.000Z:3:low:2026-12-22T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      }
     ],
     "findings_by_kind": {
-     "FRACTAL": 96,
+     "FRACTAL": 97,
      "FVG": 32,
      "RAID": 75,
      "TOUCH": 2,
      "RB_TWO_CANDLE": 27,
-     "SNR_CLOSED_BREAK": 88,
+     "SNR_CLOSED_BREAK": 89,
      "FRACTAL_INSIDE_POI": 14
     },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
     }
    },
    "H4": {
@@ -3223,17 +3061,9 @@
      "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
      "GAP_BOUNDARY_NO_PATTERN_STITCHING"
     ],
-    "last_closed_at": "2026-12-24T18:00:00.000Z",
-    "closed_candles": 239,
+    "last_closed_at": "2026-12-24T22:00:00.000Z",
+    "closed_candles": 240,
     "last_closed_candles": [
-     {
-      "time": "2026-12-22T18:00:00.000Z",
-      "closed_at": "2026-12-22T22:00:00.000Z",
-      "open": 1.07021,
-      "high": 1.07054,
-      "low": 1.06994,
-      "close": 1.07004
-     },
      {
       "time": "2026-12-22T22:00:00.000Z",
       "closed_at": "2026-12-23T02:00:00.000Z",
@@ -3321,6 +3151,14 @@
       "high": 1.07173,
       "low": 1.06982,
       "close": 1.07084
+     },
+     {
+      "time": "2026-12-24T18:00:00.000Z",
+      "closed_at": "2026-12-24T22:00:00.000Z",
+      "open": 1.07085,
+      "high": 1.07115,
+      "low": 1.07004,
+      "close": 1.07026
      }
     ],
     "dealing_range": {
@@ -3333,14 +3171,89 @@
      "current": null,
      "current_h4_position": null,
      "reference": {
-      "price": 1.07084,
-      "at": "2026-12-24T18:00:00.000Z",
+      "price": 1.07026,
+      "at": "2026-12-24T22:00:00.000Z",
       "basis": "LAST_CLOSED_OWN_TF"
      },
      "premium_discount": null
     },
     "levels": {
      "above": [
+      {
+       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
+       "ids": [
+        "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 1.07054,
+       "upper": 1.07054,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.00028,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+       ],
+       "distance_atr_d1": 0.0407,
+       "nested_in": [
+        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
+       ],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 1,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 1
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-24T22:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-24T18:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+       "ids": [
+        "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 1.07173,
+       "upper": 1.07173,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.00147,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+       ],
+       "distance_atr_d1": 0.2136,
+       "nested_in": [
+        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
+       ],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      },
       {
        "id": "EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:high:2026-12-21T14:00:00.000Z",
        "ids": [
@@ -3353,12 +3266,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00096,
+       "distance": 0.00154,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:high:2026-12-21T14:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:high:2026-12-21T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.136,
+       "distance_atr_d1": 0.2238,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3391,12 +3304,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00112,
+       "distance": 0.0017,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.1587,
+       "distance_atr_d1": 0.247,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3423,12 +3336,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00131,
+       "distance": 0.00189,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-15T10:00:00.000Z:3:low:2026-12-15T06:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-15T10:00:00.000Z:3:low:2026-12-15T06:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.1856,
+       "distance_atr_d1": 0.2747,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3453,152 +3366,9 @@
          }
         ]
        }
-      },
-      {
-       "id": "EURUSD:H4:bid:FRACTAL:2026-12-17T14:00:00.000Z:3:high:2026-12-17T10:00:00.000Z",
-       "ids": [
-        "EURUSD:H4:bid:FRACTAL:2026-12-17T14:00:00.000Z:3:high:2026-12-17T10:00:00.000Z"
-       ],
-       "kind": "FRACTAL",
-       "lower": 1.0723,
-       "upper": 1.0723,
-       "bounds_basis": "ORIGINAL",
-       "state": "CONSUMED",
-       "formation_status": "CONFIRMED",
-       "fill": null,
-       "distance": 0.00146,
-       "contexts": [],
-       "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-17T14:00:00.000Z:3:high:2026-12-17T10:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
-       ],
-       "distance_atr_d1": 0.2068,
-       "nested_in": [
-        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
-       ],
-       "kl_events": {
-        "bounds_basis": "ORIGINAL",
-        "own_tf_counts": {
-         "TOUCH": 1,
-         "REJECTION": 0,
-         "ACCEPTANCE": 2,
-         "RAID": 1
-        },
-        "last": [
-         {
-          "tf": "H4",
-          "type": "ACCEPTANCE",
-          "at": "2026-12-18T14:00:00.000Z"
-         },
-         {
-          "tf": "H4",
-          "type": "RAID",
-          "at": "2026-12-18T10:00:00.000Z"
-         }
-        ]
-       }
-      },
-      {
-       "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-16T06:00:00.000Z:2026-12-15T10:00:00.000Z",
-       "ids": [
-        "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-16T06:00:00.000Z:2026-12-15T10:00:00.000Z"
-       ],
-       "kind": "SNR_CLOSED_BREAK",
-       "lower": 1.07351,
-       "upper": 1.07413,
-       "bounds_basis": "ORIGINAL",
-       "state": "TESTED",
-       "formation_status": "CONFIRMED",
-       "fill": null,
-       "distance": 0.00267,
-       "contexts": [
-        {
-         "id": "EURUSD:H4:bid:FRACTAL:2026-12-14T18:00:00.000Z:3:high:2026-12-14T14:00:00.000Z",
-         "relationships": [
-          "kl_id"
-         ],
-         "evidence_ids": [
-          "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-16T06:00:00.000Z:2026-12-15T10:00:00.000Z"
-         ]
-        },
-        {
-         "id": "EURUSD:MN1:bid:FVG:2025-04-01T00:00:00.000Z:",
-         "relationships": [
-          "snr_opposing_kl_id"
-         ],
-         "evidence_ids": [
-          "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-16T06:00:00.000Z:2026-12-15T10:00:00.000Z"
-         ]
-        }
-       ],
-       "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-16T06:00:00.000Z:2026-12-15T10:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
-       ],
-       "distance_atr_d1": 0.3783,
-       "nested_in": [
-        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
-       ],
-       "kl_events": {
-        "bounds_basis": "ORIGINAL",
-        "own_tf_counts": {
-         "TOUCH": 1,
-         "REJECTION": 0,
-         "ACCEPTANCE": 0,
-         "RAID": 0
-        },
-        "last": [
-         {
-          "tf": "H4",
-          "type": "TOUCH",
-          "at": "2026-12-18T02:00:00.000Z"
-         }
-        ]
-       }
       }
      ],
      "below": [
-      {
-       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
-       "ids": [
-        "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z"
-       ],
-       "kind": "FRACTAL",
-       "lower": 1.07054,
-       "upper": 1.07054,
-       "bounds_basis": "ORIGINAL",
-       "state": "CONSUMED",
-       "formation_status": "CONFIRMED",
-       "fill": null,
-       "distance": 0.0003,
-       "contexts": [],
-       "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
-       ],
-       "distance_atr_d1": 0.0425,
-       "nested_in": [
-        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
-       ],
-       "kl_events": {
-        "bounds_basis": "ORIGINAL",
-        "own_tf_counts": {
-         "TOUCH": 1,
-         "REJECTION": 0,
-         "ACCEPTANCE": 3,
-         "RAID": 1
-        },
-        "last": [
-         {
-          "tf": "H4",
-          "type": "ACCEPTANCE",
-          "at": "2026-12-24T18:00:00.000Z"
-         },
-         {
-          "tf": "H4",
-          "type": "TOUCH",
-          "at": "2026-12-22T22:00:00.000Z"
-         }
-        ]
-       }
-      },
       {
        "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T14:00:00.000Z:2026-12-22T14:00:00.000Z",
        "ids": [
@@ -3608,10 +3378,10 @@
        "lower": 1.06951,
        "upper": 1.07021,
        "bounds_basis": "ORIGINAL",
-       "state": "ACTIVE",
+       "state": "TESTED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00063,
+       "distance": 0.00005,
        "contexts": [
         {
          "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
@@ -3633,9 +3403,9 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T14:00:00.000Z:2026-12-22T14:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T14:00:00.000Z:2026-12-22T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.0893,
+       "distance_atr_d1": 0.0073,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3643,11 +3413,17 @@
         "bounds_basis": "ORIGINAL",
         "own_tf_counts": {
          "TOUCH": 0,
-         "REJECTION": 0,
+         "REJECTION": 1,
          "ACCEPTANCE": 0,
          "RAID": 0
         },
-        "last": []
+        "last": [
+         {
+          "tf": "H4",
+          "type": "REJECTION",
+          "at": "2026-12-24T22:00:00.000Z"
+         }
+        ]
        }
       },
       {
@@ -3662,12 +3438,12 @@
        "state": "ACTIVE",
        "formation_status": "CONFIRMED",
        "fill": "UNTOUCHED",
-       "distance": 0.00102,
+       "distance": 0.00044,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FVG:2026-12-24T14:00:00.000Z:&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FVG:2026-12-24T14:00:00.000Z:&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.1445,
+       "distance_atr_d1": 0.0639,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3694,12 +3470,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00145,
+       "distance": 0.00087,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.2054,
+       "distance_atr_d1": 0.1264,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3732,12 +3508,12 @@
        "state": "CONSUMED",
        "formation_status": "CONFIRMED",
        "fill": null,
-       "distance": 0.00175,
+       "distance": 0.00117,
        "contexts": [],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:low:2026-12-21T14:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:low:2026-12-21T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
-       "distance_atr_d1": 0.2479,
+       "distance_atr_d1": 0.17,
        "nested_in": [
         "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
        ],
@@ -3761,6 +3537,57 @@
           "at": "2026-12-24T10:00:00.000Z"
          }
         ]
+       }
+      },
+      {
+       "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T10:00:00.000Z:2026-12-23T22:00:00.000Z",
+       "ids": [
+        "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T10:00:00.000Z:2026-12-23T22:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 1.06755,
+       "upper": 1.06877,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.00149,
+       "contexts": [
+        {
+         "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z",
+         "relationships": [
+          "snr_opposing_kl_id"
+         ],
+         "evidence_ids": [
+          "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T10:00:00.000Z:2026-12-23T22:00:00.000Z"
+         ]
+        },
+        {
+         "id": "EURUSD:H4:bid:FVG:2026-12-24T02:00:00.000Z:",
+         "relationships": [
+          "kl_id"
+         ],
+         "evidence_ids": [
+          "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T10:00:00.000Z:2026-12-23T22:00:00.000Z"
+         ]
+        }
+       ],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-24T10:00:00.000Z:2026-12-23T22:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+       ],
+       "distance_atr_d1": 0.2165,
+       "nested_in": [
+        "EURUSD:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-15T22:00:00.000Z"
+       ],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
        }
       }
      ],
@@ -3799,7 +3626,7 @@
         }
        ],
        "urls": [
-        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-22T22:00:00.000Z:2026-12-22T10:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-22T22:00:00.000Z:2026-12-22T10:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
        ],
        "distance_atr_d1": 0,
        "nested_in": [
@@ -3829,21 +3656,21 @@
       }
      ],
      "eligible": {
-      "above": 118,
-      "below": 16,
+      "above": 120,
+      "below": 15,
       "at_price": 1
      },
-     "omitted": 124
+     "omitted": 125
     },
     "approach": {
-     "through": "2026-12-24T18:00:00.000Z",
-     "closes": "RISING",
-     "bars_without_correction": 2,
-     "move": 0.00267,
-     "move_atr_d1": 0.3783,
+     "through": "2026-12-24T22:00:00.000Z",
+     "closes": "FALLING",
+     "bars_without_correction": 1,
+     "move": 0.00058,
+     "move_atr_d1": 0.0843,
      "window_bars": 6,
      "overlapping_body_pairs": 3,
-     "contracting_ranges": 1,
+     "contracting_ranges": 2,
      "nearest_level_on_path": {
       "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-22T22:00:00.000Z:2026-12-22T10:00:00.000Z",
       "kind": "SNR_CLOSED_BREAK",
@@ -3854,13 +3681,26 @@
      "thresholds": "NEEDS_SPECIFICATION"
     },
     "strong_fractals": {
-     "total": 74,
+     "total": 75,
      "by_flag": {
       "VC_AT_FRACTAL": 70,
-      "RAIDED_PRIOR_FRACTAL": 28,
+      "RAIDED_PRIOR_FRACTAL": 29,
       "BOTH": 24
      },
      "items": [
+      {
+       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+       "price": 1.07173,
+       "confirmed_at": "2026-12-24T22:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [],
+       "raided_fractal_ids": [
+        "EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z"
+       ]
+      },
       {
        "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z",
        "price": 1.06723,
@@ -3897,32 +3737,6 @@
        "raided_fractal_ids": [
         "EURUSD:H4:bid:FRACTAL:2026-12-21T10:00:00.000Z:3:low:2026-12-21T06:00:00.000Z"
        ]
-      },
-      {
-       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z",
-       "price": 1.07196,
-       "confirmed_at": "2026-12-22T18:00:00.000Z",
-       "state": "ACTIVE",
-       "flags": [
-        "VC_AT_FRACTAL",
-        "RAIDED_PRIOR_FRACTAL"
-       ],
-       "vc": [
-        {
-         "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-23T02:00:00.000Z:2026-12-22T02:00:00.000Z",
-         "lower": 1.06863,
-         "upper": 1.06887
-        },
-        {
-         "id": "EURUSD:H4:bid:SNR_CLOSED_BREAK:2026-12-22T22:00:00.000Z:2026-12-22T10:00:00.000Z",
-         "lower": 1.0695,
-         "upper": 1.07159
-        }
-       ],
-       "raided_fractal_ids": [
-        "EURUSD:H4:bid:FRACTAL:2026-12-21T18:00:00.000Z:3:high:2026-12-21T14:00:00.000Z",
-        "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z"
-       ]
       }
      ],
      "significance": "NOT_EVALUATED"
@@ -3956,22 +3770,13 @@
     },
     "recent_fractals": [
      {
-      "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z",
-      "polarity": "high",
-      "price": 1.07054,
-      "confirmed_at": "2026-12-22T06:00:00.000Z",
-      "relation": "LH",
-      "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T02:00:00.000Z:3:high:2026-12-21T22:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
-     },
-     {
       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T10:00:00.000Z:3:low:2026-12-22T06:00:00.000Z",
       "polarity": "low",
       "price": 1.06746,
       "confirmed_at": "2026-12-22T14:00:00.000Z",
       "relation": "LL",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T10:00:00.000Z:3:low:2026-12-22T06:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T10:00:00.000Z:3:low:2026-12-22T06:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z",
@@ -3980,7 +3785,7 @@
       "confirmed_at": "2026-12-22T18:00:00.000Z",
       "relation": "HH",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:high:2026-12-22T10:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:H4:bid:FRACTAL:2026-12-23T18:00:00.000Z:3:low:2026-12-23T14:00:00.000Z",
@@ -3989,7 +3794,7 @@
       "confirmed_at": "2026-12-23T22:00:00.000Z",
       "relation": "LL",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-23T18:00:00.000Z:3:low:2026-12-23T14:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-23T18:00:00.000Z:3:low:2026-12-23T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z",
@@ -3998,7 +3803,7 @@
       "confirmed_at": "2026-12-24T10:00:00.000Z",
       "relation": "LH",
       "state": "CONSUMED",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T06:00:00.000Z:3:high:2026-12-24T02:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      },
      {
       "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z",
@@ -4007,11 +3812,20 @@
       "confirmed_at": "2026-12-24T14:00:00.000Z",
       "relation": "HL",
       "state": "ACTIVE",
-      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T10:00:00.000Z:3:low:2026-12-24T06:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     },
+     {
+      "id": "EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+      "polarity": "high",
+      "price": 1.07173,
+      "confirmed_at": "2026-12-24T22:00:00.000Z",
+      "relation": "HH",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&id=EURUSD:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
      }
     ],
     "findings_by_kind": {
-     "FRACTAL": 98,
+     "FRACTAL": 99,
      "FVG": 60,
      "RAID": 58,
      "TOUCH": 5,
@@ -4020,19 +3834,19 @@
      "FRACTAL_INSIDE_POI": 18
     },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
     }
    }
   },
   "coverage": {
-   "findings_total": 952,
+   "findings_total": 955,
    "history_scope": "AVAILABLE_PROVIDER_WINDOW_NOT_FULL_MARKET_HISTORY",
    "all_findings_via": "links.evidence_all"
   },
   "omitted": {
-   "levels": 346,
+   "levels": 347,
    "levels_size_trimmed": 0,
    "fact_details_size_trimmed": [],
    "findings_not_listed": "ALL_FINDINGS_PAGINATED_VIA_LINKS"
@@ -4049,18 +3863,18 @@
    "independent_ohlc_price_validation": "NOT_AVAILABLE"
   },
   "links": {
-   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-24T19:29:54.905Z",
-   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-24T19:29:54.905Z",
+   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-25T01:15:49.795Z",
+   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-25T01:15:49.795Z",
    "self": "https://capitalive.vercel.app/api/brief?symbol=EURUSD&side=bid&grid=ny",
    "desk_report": "https://capitalive.vercel.app/api/desk-report?symbol=EURUSD&side=bid&grid=ny",
    "market_context": "https://capitalive.vercel.app/api/desk-report?symbol=EURUSD&side=bid&grid=ny&view=market-context",
-   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&limit=50&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
-   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=24001e85bc193125f096f7b370c176f409e1fd6256cc4b29a2924ef0ab688979",
+   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
    "docs": "https://capitalive.vercel.app/llms.txt"
   },
   "trading_enabled": false
