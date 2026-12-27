@@ -1,6 +1,6 @@
 {
- "published_at": "2026-12-26T21:43:36.276Z",
- "requested_at": "2026-12-26T21:41:52.450Z",
+ "published_at": "2026-12-27T01:27:47.397Z",
+ "requested_at": "2026-12-27T01:26:00.680Z",
  "source": "https://capitalive.vercel.app/api/brief?symbols=NAS100%2CEU50%2CEURUSD%2CJP225%2CUK100%2CGER40&latest=12&include_h1=1",
  "brief": {
   "schema_version": "pa-brief-v1",
@@ -26,17 +26,17 @@
   "status": "STALE",
   "data_quality": "PARTIAL",
   "observations_available": false,
-  "generated_at": "2026-12-26T21:43:21.518Z",
-  "as_of": "2026-12-26T21:43:07.258Z",
-  "expires_at": "2026-12-26T21:45:21.518Z",
-  "snapshot_sha256": "b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
+  "generated_at": "2026-12-27T01:27:30.664Z",
+  "as_of": "2026-12-27T01:27:16.253Z",
+  "expires_at": "2026-12-27T01:29:30.664Z",
+  "snapshot_sha256": "34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
   "source": {
    "provider": "Capital.com",
    "environment": "demo",
    "analysis_schema": "pa-engine-v6",
    "price_side": "bid",
    "engine_commit": "fec2187402de8c4d5f43bca45b30573eefeb3f75",
-   "evidence_sha256": "b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
+   "evidence_sha256": "34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
    "demo_live_equivalence": "NOT_ESTABLISHED",
    "full_ohlc_published": false
   },
@@ -45,24 +45,24 @@
    "ask": 10971.4,
    "spread": 3,
    "provider_timestamp": "2026-12-24T18:14:55.978Z",
-   "retrieved_at": "2026-12-26T21:43:21.517Z",
+   "retrieved_at": "2026-12-27T01:27:30.663Z",
    "source_type": "REST",
    "market_status": "CLOSED",
-   "provider_age_seconds": 185305.54,
+   "provider_age_seconds": 198754.686,
    "fresh": false,
    "used_as_closed_evidence": false
   },
   "freshness": {
    "quote_status": "MARKET_CLOSED",
-   "quote_retrieved_at": "2026-12-26T21:43:21.517Z",
+   "quote_retrieved_at": "2026-12-27T01:27:30.663Z",
    "data_quality": "PARTIAL",
    "stale_reasons": [
     "H4_CLOSED_CANDLE_DELAY"
    ],
    "quote_max_seconds": 120,
    "h4_max_delay_seconds": 600,
-   "h4_delay_seconds": 157401.518,
-   "source_age_seconds": 14.26,
+   "h4_delay_seconds": 170850.664,
+   "source_age_seconds": 14.411,
    "delivery_max_seconds": 120
   },
   "warnings": [
@@ -70,6 +70,7 @@
    "PARTIAL_AGGREGATION",
    "GAP_BOUNDARY_NO_PATTERN_STITCHING",
    "PROVIDER_VALIDATION_LOSS",
+   "REQUESTED_HISTORY_INCOMPLETE",
    "H4_CLOSED_CANDLE_DELAY"
   ],
   "reference": null,
@@ -234,9 +235,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f"
     }
    },
    "W1": {
@@ -247,19 +248,12 @@
      "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
      "PARTIAL_AGGREGATION",
      "GAP_BOUNDARY_NO_PATTERN_STITCHING",
+     "REQUESTED_HISTORY_INCOMPLETE",
      "PROVIDER_VALIDATION_LOSS"
     ],
-    "last_closed_at": "2026-12-20T00:00:00.000Z",
+    "last_closed_at": "2026-12-27T00:00:00.000Z",
     "closed_candles": 118,
     "last_closed_candles": [
-     {
-      "time": "2026-09-27T00:00:00.000Z",
-      "closed_at": "2026-10-04T00:00:00.000Z",
-      "open": 10728.8,
-      "high": 10761.7,
-      "low": 10388.9,
-      "close": 10492.6
-     },
      {
       "time": "2026-10-04T00:00:00.000Z",
       "closed_at": "2026-10-11T00:00:00.000Z",
@@ -347,6 +341,14 @@
       "high": 10823.2,
       "low": 10471,
       "close": 10668.3
+     },
+     {
+      "time": "2026-12-20T00:00:00.000Z",
+      "closed_at": "2026-12-27T00:00:00.000Z",
+      "open": 10672.6,
+      "high": 10977.7,
+      "low": 10659.4,
+      "close": 10968.4
      }
     ],
     "dealing_range": null,
@@ -357,9 +359,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f"
     }
    },
    "D1": {
@@ -480,9 +482,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f"
     }
    },
    "H4": {
@@ -601,14 +603,14 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f"
     }
    }
   },
   "coverage": {
-   "findings_total": 804,
+   "findings_total": 802,
    "history_scope": "AVAILABLE_PROVIDER_WINDOW_NOT_FULL_MARKET_HISTORY",
    "all_findings_via": "links.evidence_all"
   },
@@ -630,18 +632,18 @@
    "independent_ohlc_price_validation": "NOT_AVAILABLE"
   },
   "links": {
-   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=H1&as_of=2026-12-26T21:43:07.258Z",
-   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=H1&as_of=2026-12-26T21:43:07.258Z",
+   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=UK100&side=bid&grid=ny&timeframe=H1&as_of=2026-12-27T01:27:16.253Z",
+   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&timeframe=H1&as_of=2026-12-27T01:27:16.253Z",
    "self": "https://capitalive.vercel.app/api/brief?symbol=UK100&side=bid&grid=ny",
    "desk_report": "https://capitalive.vercel.app/api/desk-report?symbol=UK100&side=bid&grid=ny",
    "market_context": "https://capitalive.vercel.app/api/desk-report?symbol=UK100&side=bid&grid=ny&view=market-context",
-   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&limit=50&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
-   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=b805e648f3a789b8a098cb1fd0aab88f1154f6b88b4816479ae559dfcfddce94",
+   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&limit=50&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
+   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=UK100&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=34b057d5b928e338fa360cc73113412dc456ab3b5c9bfcb83be40bdb9695047f",
    "docs": "https://capitalive.vercel.app/llms.txt"
   },
   "trading_enabled": false

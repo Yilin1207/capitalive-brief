@@ -1,6 +1,6 @@
 {
- "published_at": "2026-12-26T21:43:36.276Z",
- "requested_at": "2026-12-26T21:41:52.450Z",
+ "published_at": "2026-12-27T01:27:47.397Z",
+ "requested_at": "2026-12-27T01:26:00.680Z",
  "source": "https://capitalive.vercel.app/api/brief?symbols=NAS100%2CEU50%2CEURUSD%2CJP225%2CUK100%2CGER40&latest=12&include_h1=1",
  "brief": {
   "schema_version": "pa-brief-v1",
@@ -26,17 +26,17 @@
   "status": "STALE",
   "data_quality": "PARTIAL",
   "observations_available": false,
-  "generated_at": "2026-12-26T21:42:48.809Z",
-  "as_of": "2026-12-26T21:42:35.506Z",
-  "expires_at": "2026-12-26T21:44:48.809Z",
-  "snapshot_sha256": "a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+  "generated_at": "2026-12-27T01:26:46.940Z",
+  "as_of": "2026-12-27T01:26:33.659Z",
+  "expires_at": "2026-12-27T01:28:46.940Z",
+  "snapshot_sha256": "d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
   "source": {
    "provider": "Capital.com",
    "environment": "demo",
    "analysis_schema": "pa-engine-v6",
    "price_side": "bid",
    "engine_commit": "fec2187402de8c4d5f43bca45b30573eefeb3f75",
-   "evidence_sha256": "a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "evidence_sha256": "d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
    "demo_live_equivalence": "NOT_ESTABLISHED",
    "full_ohlc_published": false
   },
@@ -45,28 +45,29 @@
    "ask": 1.07033,
    "spread": 0.0000700000000000145,
    "provider_timestamp": "2026-12-24T21:59:49.364Z",
-   "retrieved_at": "2026-12-26T21:42:48.809Z",
+   "retrieved_at": "2026-12-27T01:26:46.940Z",
    "source_type": "REST",
    "market_status": "CLOSED",
-   "provider_age_seconds": 171779.445,
+   "provider_age_seconds": 185217.576,
    "fresh": false,
    "used_as_closed_evidence": false
   },
   "freshness": {
    "quote_status": "MARKET_CLOSED",
-   "quote_retrieved_at": "2026-12-26T21:42:48.809Z",
+   "quote_retrieved_at": "2026-12-27T01:26:46.940Z",
    "data_quality": "PARTIAL",
    "stale_reasons": [
     "H4_CLOSED_CANDLE_DELAY"
    ],
    "quote_max_seconds": 120,
    "h4_max_delay_seconds": 600,
-   "h4_delay_seconds": 157368.809,
-   "source_age_seconds": 13.303,
+   "h4_delay_seconds": 170806.94,
+   "source_age_seconds": 13.281,
    "delivery_max_seconds": 120
   },
   "warnings": [
    "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
+   "REQUESTED_HISTORY_INCOMPLETE",
    "GAP_BOUNDARY_NO_PATTERN_STITCHING",
    "H4_CLOSED_CANDLE_DELAY"
   ],
@@ -229,9 +230,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a"
     }
    },
    "W1": {
@@ -239,19 +240,12 @@
     "grid": "utc_week",
     "data_quality": "PARTIAL",
     "warnings": [
-     "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED"
+     "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
+     "REQUESTED_HISTORY_INCOMPLETE"
     ],
-    "last_closed_at": "2026-12-20T00:00:00.000Z",
+    "last_closed_at": "2026-12-27T00:00:00.000Z",
     "closed_candles": 119,
     "last_closed_candles": [
-     {
-      "time": "2026-09-27T00:00:00.000Z",
-      "closed_at": "2026-10-04T00:00:00.000Z",
-      "open": 1.13815,
-      "high": 1.13911,
-      "low": 1.12147,
-      "close": 1.12522
-     },
      {
       "time": "2026-10-04T00:00:00.000Z",
       "closed_at": "2026-10-11T00:00:00.000Z",
@@ -339,6 +333,14 @@
       "high": 1.07914,
       "low": 1.06624,
       "close": 1.06661
+     },
+     {
+      "time": "2026-12-20T00:00:00.000Z",
+      "closed_at": "2026-12-27T00:00:00.000Z",
+      "open": 1.06648,
+      "high": 1.07196,
+      "low": 1.06634,
+      "close": 1.07026
      }
     ],
     "dealing_range": null,
@@ -349,9 +351,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a"
     }
    },
    "D1": {
@@ -469,9 +471,9 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a"
     }
    },
    "H4": {
@@ -590,14 +592,14 @@
     "recent_fractals": null,
     "findings_by_kind": null,
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a"
     }
    }
   },
   "coverage": {
-   "findings_total": 955,
+   "findings_total": 960,
    "history_scope": "AVAILABLE_PROVIDER_WINDOW_NOT_FULL_MARKET_HISTORY",
    "all_findings_via": "links.evidence_all"
   },
@@ -619,18 +621,18 @@
    "independent_ohlc_price_validation": "NOT_AVAILABLE"
   },
   "links": {
-   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-26T21:42:35.506Z",
-   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-26T21:42:35.506Z",
+   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-27T01:26:33.659Z",
+   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&timeframe=H1&as_of=2026-12-27T01:26:33.659Z",
    "self": "https://capitalive.vercel.app/api/brief?symbol=EURUSD&side=bid&grid=ny",
    "desk_report": "https://capitalive.vercel.app/api/desk-report?symbol=EURUSD&side=bid&grid=ny",
    "market_context": "https://capitalive.vercel.app/api/desk-report?symbol=EURUSD&side=bid&grid=ny&view=market-context",
-   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&limit=50&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
-   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=a6dd12c50ad552813d2dc7ecf069bbe582221f7dea83296cdeb7addda473af05",
+   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&limit=50&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
+   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EURUSD&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=d9ec2ad341dfd022ffe2b27c0d7e28d0ed019d8d8f2e382773092afbc4235d6a",
    "docs": "https://capitalive.vercel.app/llms.txt"
   },
   "trading_enabled": false
