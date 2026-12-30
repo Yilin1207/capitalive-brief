@@ -1,6 +1,6 @@
 {
- "published_at": "2026-12-30T12:46:34.435Z",
- "requested_at": "2026-12-30T12:45:05.625Z",
+ "published_at": "2026-12-30T20:13:16.260Z",
+ "requested_at": "2026-12-30T20:11:54.052Z",
  "source": "https://capitalive.vercel.app/api/brief?symbols=NAS100%2CEU50%2CEURUSD%2CJP225%2CUK100%2CGER40&latest=12&include_h1=1",
  "brief": {
   "schema_version": "pa-brief-v1",
@@ -21,59 +21,66 @@
   "engine": {
    "contract": "pa-engine-v6.1",
    "revision": "pa-only-6.1.1",
-   "commit": "fec2187402de8c4d5f43bca45b30573eefeb3f75"
+   "commit": "3641f0661c69f6c381a27e900deba9e367804c15"
   },
-  "status": "STALE",
+  "status": "PARTIAL",
   "data_quality": "PARTIAL",
-  "observations_available": false,
-  "generated_at": "2026-12-30T12:45:28.438Z",
-  "as_of": "2026-12-30T12:45:14.831Z",
-  "expires_at": "2026-12-30T12:47:28.438Z",
-  "snapshot_sha256": "5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
+  "observations_available": true,
+  "generated_at": "2026-12-30T20:12:16.329Z",
+  "as_of": "2026-12-30T20:12:02.924Z",
+  "expires_at": "2026-12-30T20:14:04.562Z",
+  "snapshot_sha256": "5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
   "source": {
    "provider": "Capital.com",
    "environment": "demo",
    "analysis_schema": "pa-engine-v6",
    "price_side": "bid",
-   "engine_commit": "fec2187402de8c4d5f43bca45b30573eefeb3f75",
-   "evidence_sha256": "5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
+   "engine_commit": "3641f0661c69f6c381a27e900deba9e367804c15",
+   "evidence_sha256": "5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
    "demo_live_equivalence": "NOT_ESTABLISHED",
    "full_ohlc_published": false
   },
   "quote": {
-   "bid": 6306.7,
-   "ask": 6308.2,
+   "bid": 6291.8,
+   "ask": 6293.3,
    "spread": 1.5,
-   "provider_timestamp": "2026-12-30T12:41:30.591Z",
-   "retrieved_at": "2026-12-30T12:45:28.437Z",
+   "provider_timestamp": "2026-12-30T20:12:04.562Z",
+   "retrieved_at": "2026-12-30T20:12:16.329Z",
    "source_type": "REST",
    "market_status": "TRADEABLE",
-   "provider_age_seconds": 237.847,
-   "fresh": false,
+   "provider_age_seconds": 11.767,
+   "fresh": true,
    "used_as_closed_evidence": false
   },
   "freshness": {
-   "quote_status": "STALE",
-   "quote_retrieved_at": "2026-12-30T12:45:28.437Z",
+   "quote_status": "FRESH",
+   "quote_retrieved_at": "2026-12-30T20:12:16.329Z",
    "data_quality": "PARTIAL",
-   "stale_reasons": [
-    "QUOTE_STALE"
-   ],
+   "stale_reasons": [],
    "quote_max_seconds": 120,
    "h4_max_delay_seconds": 600,
    "h4_delay_seconds": 0,
-   "source_age_seconds": 13.607,
+   "source_age_seconds": 13.405,
    "delivery_max_seconds": 120
   },
   "warnings": [
    "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
    "PARTIAL_AGGREGATION",
    "GAP_BOUNDARY_NO_PATTERN_STITCHING",
-   "PROVIDER_VALIDATION_LOSS",
-   "QUOTE_STALE"
+   "PROVIDER_VALIDATION_LOSS"
   ],
-  "reference": null,
-  "atr_d1": null,
+  "reference": {
+   "price": 6301.8,
+   "at": "2026-12-30T18:00:00.000Z",
+   "basis": "LAST_CLOSED_H4_CLOSE"
+  },
+  "atr_d1": {
+   "value": 83.1857142857,
+   "period": 14,
+   "basis": "D1_CLOSED_TRUE_RANGE_MEAN",
+   "through": "2026-12-29T22:00:00.000Z",
+   "use": "DISTANCE_UNIT_ONLY_NOT_A_THRESHOLD"
+  },
   "approach_config": {
    "window_bars": 6,
    "expansion_min_bars": null,
@@ -113,8 +120,726 @@
    "kl_events": "CLOSED_CANDLES_OWN_AND_LOWER_TF_AFTER_FORMATION: TOUCH inside / REJECTION close back beyond near edge / ACCEPTANCE close beyond far edge / RAID fractal wick beyond, close back; colour and wick share are not criteria",
    "fvg_bounds": "UNFILLED_REMAINDER"
   },
-  "h1_execution": null,
-  "thesis_inputs": null,
+  "h1_execution": {
+   "status": "PARTIAL",
+   "as_of": "2026-12-30T20:12:02.924Z",
+   "symbol": "EU50",
+   "price_side": "bid",
+   "timeframe": "H1",
+   "provider": "Capital.com",
+   "grid": "utc",
+   "last_closed_at": "2026-12-30T20:00:00.000Z",
+   "warnings": [
+    "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
+    "GAP_BOUNDARY_NO_PATTERN_STITCHING"
+   ],
+   "window_start": "2026-12-30T08:00:00.000Z",
+   "last_closed_candles": [
+    {
+     "time": "2026-12-30T08:00:00.000Z",
+     "closed_at": "2026-12-30T09:00:00.000Z",
+     "open": 6307,
+     "high": 6312,
+     "low": 6300,
+     "close": 6309,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T09:00:00.000Z",
+     "closed_at": "2026-12-30T10:00:00.000Z",
+     "open": 6309.5,
+     "high": 6323,
+     "low": 6309,
+     "close": 6320,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T10:00:00.000Z",
+     "closed_at": "2026-12-30T11:00:00.000Z",
+     "open": 6319,
+     "high": 6320,
+     "low": 6305,
+     "close": 6313.2,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T11:00:00.000Z",
+     "closed_at": "2026-12-30T12:00:00.000Z",
+     "open": 6313.4,
+     "high": 6314.1,
+     "low": 6306.4,
+     "close": 6311.1,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T12:00:00.000Z",
+     "closed_at": "2026-12-30T13:00:00.000Z",
+     "open": 6311.4,
+     "high": 6311.4,
+     "low": 6303.6,
+     "close": 6309,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T13:00:00.000Z",
+     "closed_at": "2026-12-30T14:00:00.000Z",
+     "open": 6309.3,
+     "high": 6318.6,
+     "low": 6308.3,
+     "close": 6317.6,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T14:00:00.000Z",
+     "closed_at": "2026-12-30T15:00:00.000Z",
+     "open": 6318.6,
+     "high": 6322.6,
+     "low": 6313.6,
+     "close": 6320.6,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T15:00:00.000Z",
+     "closed_at": "2026-12-30T16:00:00.000Z",
+     "open": 6321.6,
+     "high": 6325.6,
+     "low": 6312.6,
+     "close": 6319.6,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T16:00:00.000Z",
+     "closed_at": "2026-12-30T17:00:00.000Z",
+     "open": 6320.6,
+     "high": 6321.6,
+     "low": 6312.8,
+     "close": 6312.8,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T17:00:00.000Z",
+     "closed_at": "2026-12-30T18:00:00.000Z",
+     "open": 6313.8,
+     "high": 6316.8,
+     "low": 6301.8,
+     "close": 6301.8,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T18:00:00.000Z",
+     "closed_at": "2026-12-30T19:00:00.000Z",
+     "open": 6302.8,
+     "high": 6304.8,
+     "low": 6290.8,
+     "close": 6291.8,
+     "segment": 2
+    },
+    {
+     "time": "2026-12-30T19:00:00.000Z",
+     "closed_at": "2026-12-30T20:00:00.000Z",
+     "open": 6292.8,
+     "high": 6295.8,
+     "low": 6286.8,
+     "close": 6293.8,
+     "segment": 2
+    }
+   ],
+   "fractals": [
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T08:00:00.000Z:3:high:2026-12-30T07:00:00.000Z",
+     "polarity": "high",
+     "price": 6313,
+     "pivot_at": "2026-12-30T07:00:00.000Z",
+     "confirmed_at": "2026-12-30T09:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T10:00:00.000Z"
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T09:00:00.000Z:3:low:2026-12-30T08:00:00.000Z",
+     "polarity": "low",
+     "price": 6300,
+     "pivot_at": "2026-12-30T08:00:00.000Z",
+     "confirmed_at": "2026-12-30T10:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T19:00:00.000Z"
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T09:00:00.000Z",
+     "polarity": "high",
+     "price": 6323,
+     "pivot_at": "2026-12-30T09:00:00.000Z",
+     "confirmed_at": "2026-12-30T11:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T16:00:00.000Z"
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T11:00:00.000Z:3:low:2026-12-30T10:00:00.000Z",
+     "polarity": "low",
+     "price": 6305,
+     "pivot_at": "2026-12-30T10:00:00.000Z",
+     "confirmed_at": "2026-12-30T12:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T13:00:00.000Z"
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T13:00:00.000Z:3:low:2026-12-30T12:00:00.000Z",
+     "polarity": "low",
+     "price": 6303.6,
+     "pivot_at": "2026-12-30T12:00:00.000Z",
+     "confirmed_at": "2026-12-30T14:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T18:00:00.000Z"
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T16:00:00.000Z:3:high:2026-12-30T15:00:00.000Z",
+     "polarity": "high",
+     "price": 6325.6,
+     "pivot_at": "2026-12-30T15:00:00.000Z",
+     "confirmed_at": "2026-12-30T17:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": null
+    },
+    {
+     "id": "EU50:H1:bid:FRACTAL:2026-12-30T16:00:00.000Z:3:low:2026-12-30T15:00:00.000Z",
+     "polarity": "low",
+     "price": 6312.6,
+     "pivot_at": "2026-12-30T15:00:00.000Z",
+     "confirmed_at": "2026-12-30T17:00:00.000Z",
+     "formed_after_dr_extreme": false,
+     "segment": 2,
+     "first_observed_raid_at": "2026-12-30T18:00:00.000Z"
+    }
+   ],
+   "fvg": [
+    {
+     "id": "EU50:H1:bid:FVG:2026-12-30T14:00:00.000Z:",
+     "confirmed_at": "2026-12-30T15:00:00.000Z",
+     "polarity": "bullish",
+     "lower": 6311.4,
+     "upper": 6313.6,
+     "observed_fill_fraction": 1,
+     "remaining": null
+    },
+    {
+     "id": "EU50:H1:bid:FVG:2026-12-30T18:00:00.000Z:",
+     "confirmed_at": "2026-12-30T19:00:00.000Z",
+     "polarity": "bearish",
+     "lower": 6304.8,
+     "upper": 6312.8,
+     "observed_fill_fraction": 0,
+     "remaining": {
+      "lower": 6304.8,
+      "upper": 6312.8
+     }
+    },
+    {
+     "id": "EU50:H1:bid:FVG:2026-12-30T19:00:00.000Z:",
+     "confirmed_at": "2026-12-30T20:00:00.000Z",
+     "polarity": "bearish",
+     "lower": 6295.8,
+     "upper": 6301.8,
+     "observed_fill_fraction": 0,
+     "remaining": {
+      "lower": 6295.8,
+      "upper": 6301.8
+     }
+    }
+   ],
+   "new_fvg_count": {
+    "bullish": 1,
+    "bearish": 2
+   },
+   "approach": {
+    "through": "2026-12-30T20:00:00.000Z",
+    "closes": "RISING",
+    "bars_without_correction": 1,
+    "move": 2,
+    "move_atr_d1": 0.024,
+    "window_bars": 6,
+    "overlapping_body_pairs": 5,
+    "contracting_ranges": 2,
+    "nearest_level_on_path": null,
+    "flag": "NOT_EVALUATED",
+    "thresholds": "NEEDS_SPECIFICATION",
+    "window_start": "2026-12-30T14:00:00.000Z",
+    "mean_body": 5.9666666667,
+    "last_body": 1,
+    "new_fvg_count": 3
+   },
+   "price_vs_h4_range": null,
+   "h4_range": null,
+   "idm_in_h4": {
+    "range_available": false,
+    "consumed_total": 0,
+    "pullback_extreme": null,
+    "pullback_side_known": false,
+    "selection": "UNRAIDED_H1_INSIDE_ACTIVE_H4_SORTED_BY_DISTANCE_TO_EQ",
+    "items": [],
+    "total": 0,
+    "omitted": 0
+   },
+   "snapshot_sha256": "f7a2590472a803e72498f61cc44ca6bafa0cae7bb12b553bf08cbc3b5493c6a9"
+  },
+  "thesis_inputs": {
+   "as_of": "2026-12-30T20:12:02.924Z",
+   "location": {
+    "reference": {
+     "at": "2026-12-30T18:00:00.000Z",
+     "price": 6301.8,
+     "basis": "LAST_CLOSED_H4_CLOSE"
+    },
+    "active_dr": {
+     "MN1": null,
+     "W1": null,
+     "D1": null,
+     "H4": null
+    },
+    "priority_tf": null,
+    "nearest_kl": {
+     "MN1": {
+      "above": {
+       "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+       "kind": "FRACTAL",
+       "confirmed_at": "2026-10-01T00:00:00.000Z",
+       "near": 6579.5,
+       "far": 6579.5,
+       "distance_points": 277.7,
+       "distance_atr_d1": null,
+       "state": "ACTIVE",
+       "nested_in": [],
+       "nested_in_omitted": 0
+      },
+      "below": {
+       "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z",
+       "kind": "SNR_CLOSED_BREAK",
+       "confirmed_at": "2026-07-01T00:00:00.000Z",
+       "near": 6093.7,
+       "far": 5898.5,
+       "distance_points": 208.1,
+       "distance_atr_d1": null,
+       "state": "TESTED",
+       "nested_in": [],
+       "nested_in_omitted": 0
+      }
+     },
+     "W1": {
+      "above": {
+       "id": "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z",
+       "kind": "FRACTAL",
+       "confirmed_at": "2026-11-22T00:00:00.000Z",
+       "near": 6430.5,
+       "far": 6430.5,
+       "distance_points": 128.7,
+       "distance_atr_d1": null,
+       "state": "ACTIVE",
+       "nested_in": [],
+       "nested_in_omitted": 0
+      },
+      "below": {
+       "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z",
+       "kind": "SNR_CLOSED_BREAK",
+       "confirmed_at": "2026-12-27T00:00:00.000Z",
+       "near": 6178.9,
+       "far": 6111.1,
+       "distance_points": 122.9,
+       "distance_atr_d1": null,
+       "state": "ACTIVE",
+       "nested_in": [],
+       "nested_in_omitted": 0
+      }
+     },
+     "D1": {
+      "above": null,
+      "below": null
+     },
+     "H4": {
+      "above": null,
+      "below": {
+       "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z",
+       "kind": "SNR_CLOSED_BREAK",
+       "confirmed_at": "2026-12-30T06:00:00.000Z",
+       "near": 6301.3,
+       "far": 6287.6,
+       "distance_points": 0.5,
+       "distance_atr_d1": null,
+       "state": "TESTED",
+       "nested_in": [],
+       "nested_in_omitted": 0
+      }
+     }
+    },
+    "midpoints": {
+     "W1": {
+      "origin": {
+       "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+       "polarity": "low",
+       "price": 5939.8,
+       "at": "2026-12-13T00:00:00.000Z",
+       "confirmed_at": "2026-12-27T00:00:00.000Z"
+      },
+      "extreme": 6290.8,
+      "extreme_at": "2026-12-27T00:00:00.000Z",
+      "midpoint": 6115.3
+     },
+     "D1": null
+    },
+    "atr_d1": null,
+    "distance_unit": {
+     "name": "point",
+     "price_per_unit": 1
+    }
+   },
+   "execution": {
+    "idm": {
+     "MN1": {
+      "items": [
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+        "polarity": "low",
+        "price": 5939.8,
+        "confirmed_at": "2026-12-27T00:00:00.000Z",
+        "tf_relation": "X-1",
+        "inside_active_dr": false,
+        "inside_kl": [
+         "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+        ],
+        "inside_kl_omitted": 0,
+        "state": "ACTIVE"
+       },
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-10-25T00:00:00.000Z:3:low:2026-10-18T00:00:00.000Z",
+        "polarity": "low",
+        "price": 6019.3,
+        "confirmed_at": "2026-11-01T00:00:00.000Z",
+        "tf_relation": "X-1",
+        "inside_active_dr": false,
+        "inside_kl": [
+         "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+        ],
+        "inside_kl_omitted": 0,
+        "state": "CONSUMED"
+       },
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-10-11T00:00:00.000Z:3:low:2026-10-04T00:00:00.000Z",
+        "polarity": "low",
+        "price": 6089.6,
+        "confirmed_at": "2026-10-18T00:00:00.000Z",
+        "tf_relation": "X-1",
+        "inside_active_dr": false,
+        "inside_kl": [
+         "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+        ],
+        "inside_kl_omitted": 0,
+        "state": "CONSUMED"
+       }
+      ],
+      "total": 4,
+      "omitted": 1
+     },
+     "W1": {
+      "items": [],
+      "total": 0,
+      "omitted": 0
+     },
+     "D1": {
+      "items": [],
+      "total": 0,
+      "omitted": 0
+     },
+     "H4": {
+      "items": [],
+      "total": 0,
+      "omitted": 0
+     }
+    },
+    "movement_origins": {
+     "MN1": {
+      "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+      "polarity": "high",
+      "price": 6579.5,
+      "at": "2026-08-01T00:00:00.000Z",
+      "confirmed_at": "2026-10-01T00:00:00.000Z"
+     },
+     "W1": {
+      "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+      "polarity": "low",
+      "price": 5939.8,
+      "at": "2026-12-13T00:00:00.000Z",
+      "confirmed_at": "2026-12-27T00:00:00.000Z"
+     },
+     "D1": null,
+     "H4": null
+    },
+    "obstacles": {
+     "MN1": {
+      "above": {
+       "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+       "kind": "FRACTAL",
+       "confirmed_at": "2026-10-01T00:00:00.000Z",
+       "near": 6579.5,
+       "far": 6579.5,
+       "distance_points": 277.7,
+       "distance_atr_d1": null
+      },
+      "below": {
+       "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+       "kind": "IMPULSE_0_5",
+       "confirmed_at": "2026-12-01T00:00:00.000Z",
+       "near": 6224.15,
+       "far": 6224.15,
+       "distance_points": 77.65,
+       "distance_atr_d1": null
+      }
+     },
+     "W1": {
+      "above": {
+       "id": "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z",
+       "kind": "FRACTAL",
+       "confirmed_at": "2026-11-22T00:00:00.000Z",
+       "near": 6430.5,
+       "far": 6430.5,
+       "distance_points": 128.7,
+       "distance_atr_d1": null
+      },
+      "below": {
+       "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+       "kind": "IMPULSE_0_5",
+       "confirmed_at": "2026-12-27T00:00:00.000Z",
+       "near": 6115.3,
+       "far": 6115.3,
+       "distance_points": 186.5,
+       "distance_atr_d1": null
+      }
+     },
+     "D1": {
+      "above": null,
+      "below": null
+     },
+     "H4": {
+      "above": null,
+      "below": {
+       "id": "EU50:H4:bid:FVG:2026-12-30T02:00:00.000Z:",
+       "kind": "FVG",
+       "confirmed_at": "2026-12-30T06:00:00.000Z",
+       "near": 6299.7,
+       "far": 6299.5,
+       "distance_points": 2.1,
+       "distance_atr_d1": null
+      }
+     }
+    }
+   },
+   "strength": {
+    "window_bars": 10,
+    "thresholds": "NEEDS_SPECIFICATION",
+    "D1": {
+     "from": "2026-12-27T22:00:00.000Z",
+     "through": "2026-12-29T22:00:00.000Z",
+     "bars": 2,
+     "move_direction": "bullish",
+     "new_fvg_count": {
+      "bullish": 0,
+      "bearish": 0,
+      "with_move": 0,
+      "against_move": 0
+     },
+     "avg_body_atr": {
+      "last5": null,
+      "prev5": null
+     },
+     "overlap_ratio": 1,
+     "fractals_formed": 0,
+     "bars_without_correction": 1,
+     "last_swing": null,
+     "move_atr": null
+    },
+    "W1": {
+     "from": "2026-10-18T00:00:00.000Z",
+     "through": "2026-12-27T00:00:00.000Z",
+     "bars": 10,
+     "move_direction": "bullish",
+     "new_fvg_count": {
+      "bullish": 0,
+      "bearish": 1,
+      "with_move": 0,
+      "against_move": 1
+     },
+     "avg_body_atr": {
+      "last5": null,
+      "prev5": null
+     },
+     "overlap_ratio": 0.666667,
+     "fractals_formed": 5,
+     "bars_without_correction": 2,
+     "last_swing": {
+      "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+      "price": 5939.8,
+      "polarity": "low",
+      "confirmed_at": "2026-12-27T00:00:00.000Z"
+     },
+     "move_atr": null
+    }
+   },
+   "opposite_side": {
+    "window_bars": 10,
+    "per_list_limit": 3,
+    "D1": {
+     "kl_events": {
+      "total": 0,
+      "items": []
+     },
+     "new_rb": {
+      "total": 0,
+      "items": []
+     },
+     "new_snr": {
+      "total": 0,
+      "items": []
+     },
+     "new_fractal3": {
+      "total": 0,
+      "items": []
+     }
+    },
+    "W1": {
+     "kl_events": {
+      "total": 37,
+      "items": [
+       {
+        "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z",
+        "tf": "W1",
+        "level_tf": "MN1",
+        "level_kind": "SNR_CLOSED_BREAK",
+        "from": "above",
+        "type": "REJECTION",
+        "at": "2026-12-20T00:00:00.000Z",
+        "lower": 5898.5,
+        "upper": 6093.7
+       },
+       {
+        "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-06-07T00:00:00.000Z:2026-04-12T00:00:00.000Z",
+        "tf": "W1",
+        "level_tf": "W1",
+        "level_kind": "SNR_CLOSED_BREAK",
+        "from": "above",
+        "type": "REJECTION",
+        "at": "2026-12-20T00:00:00.000Z",
+        "lower": 5843.1,
+        "upper": 6035.5
+       },
+       {
+        "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-06-07T00:00:00.000Z:2026-05-17T00:00:00.000Z",
+        "tf": "W1",
+        "level_tf": "W1",
+        "level_kind": "SNR_CLOSED_BREAK",
+        "from": "above",
+        "type": "REJECTION",
+        "at": "2026-12-20T00:00:00.000Z",
+        "lower": 5792,
+        "upper": 5988.1
+       }
+      ]
+     },
+     "new_rb": {
+      "total": 0,
+      "items": []
+     },
+     "new_snr": {
+      "total": 4,
+      "items": [
+       {
+        "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-12-27T00:00:00.000Z",
+        "side": "SUPPORT",
+        "after_kl_delivery": false,
+        "context_count": 1
+       },
+       {
+        "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-11-15T00:00:00.000Z:2026-05-31T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-11-22T00:00:00.000Z",
+        "side": "RESISTANCE",
+        "after_kl_delivery": true,
+        "kl_id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+        "context_count": 1
+       },
+       {
+        "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-11-15T00:00:00.000Z:2026-10-18T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-11-22T00:00:00.000Z",
+        "side": "RESISTANCE",
+        "after_kl_delivery": true,
+        "kl_id": "EU50:MN1:bid:FVG:2026-10-01T00:00:00.000Z:",
+        "context_count": 1
+       }
+      ]
+     },
+     "new_fractal3": {
+      "total": 5,
+      "items": [
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-12-27T00:00:00.000Z",
+        "polarity": "low",
+        "price": 5939.8,
+        "strong": false
+       },
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-12-20T00:00:00.000Z",
+        "polarity": "high",
+        "price": 6246.7,
+        "strong": false
+       },
+       {
+        "id": "EU50:W1:bid:FRACTAL:2026-11-22T00:00:00.000Z:3:low:2026-11-15T00:00:00.000Z",
+        "tf": "W1",
+        "at": "2026-11-29T00:00:00.000Z",
+        "polarity": "low",
+        "price": 5868.8,
+        "strong": false
+       }
+      ]
+     }
+    },
+    "strong_near_price": {
+     "reference": {
+      "price": 6301.8,
+      "at": "2026-12-30T18:00:00.000Z"
+     },
+     "total": 1,
+     "items": [
+      {
+       "id": "EU50:W1:bid:FRACTAL:2025-08-03T00:00:00.000Z:3:low:2025-07-27T00:00:00.000Z",
+       "tf": "W1",
+       "kind": "FRACTAL",
+       "polarity": "low",
+       "strong": true,
+       "reason": "RAID_THEN_SNR",
+       "at": "2025-08-17T00:00:00.000Z",
+       "evidence_ids": [
+        "EU50:W1:bid:FRACTAL:2025-08-03T00:00:00.000Z:3:low:2025-07-27T00:00:00.000Z",
+        "EU50:W1:bid:FRACTAL:2025-06-29T00:00:00.000Z:3:low:2025-06-22T00:00:00.000Z",
+        "EU50:W1:bid:RAID:2025-07-27T00:00:00.000Z:EU50:W1:bid:FRACTAL:2025-06-29T00:00:00.000Z:3:low:2025-06-22T00:00:00.000Z",
+        "EU50:W1:bid:SNR_CLOSED_BREAK:2025-08-10T00:00:00.000Z:2025-07-06T00:00:00.000Z"
+       ],
+       "price": 5153.2,
+       "distance": 1148.6,
+       "distance_atr_d1": null
+      }
+     ]
+    }
+   }
+  },
   "timeframes": {
    "MN1": {
     "timeframe": "MN1",
@@ -223,17 +948,484 @@
       "close": 6112
      }
     ],
-    "dealing_range": null,
-    "levels": null,
-    "approach": null,
-    "strong_fractals": null,
-    "fractals_inside_kl": null,
-    "recent_fractals": null,
-    "findings_by_kind": null,
+    "dealing_range": {
+     "active_dr": null,
+     "selection_status": "AMBIGUOUS",
+     "balance_status": null,
+     "balanced_at": null,
+     "htf_priority": false,
+     "status": "AMBIGUOUS",
+     "current": null,
+     "current_h4_position": null,
+     "reference": {
+      "price": 6112,
+      "at": "2026-12-01T00:00:00.000Z",
+      "basis": "LAST_CLOSED_OWN_TF"
+     },
+     "premium_discount": null
+    },
+    "levels": {
+     "above": [
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6579.5,
+       "upper": 6579.5,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 277.7,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 3.3383,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      }
+     ],
+     "below": [
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6199.6,
+       "upper": 6199.6,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 102.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.2286,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-27T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-23T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 5898.5,
+       "upper": 6093.7,
+       "bounds_basis": "ORIGINAL",
+       "state": "TESTED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 208.1,
+       "contexts": [
+        {
+         "id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+         "relationships": [
+          "snr_opposing_kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+         ]
+        },
+        {
+         "id": "EU50:MN1:bid:FVG:2026-02-01T00:00:00.000Z:",
+         "relationships": [
+          "kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z"
+         ]
+        }
+       ],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 2.5016,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 2,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "TOUCH",
+          "at": "2026-12-14T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "REJECTION",
+          "at": "2026-12-14T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2025-04-01T00:00:00.000Z:3:high:2025-03-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:FRACTAL:2025-04-01T00:00:00.000Z:3:high:2025-03-01T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 5565.8,
+       "upper": 5565.8,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 736,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2025-04-01T00:00:00.000Z:3:high:2025-03-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 8.8477,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 1,
+         "RAID": 2
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-04-05T00:00:00.000Z"
+         },
+         {
+          "tf": "MN1",
+          "type": "RAID",
+          "at": "2026-04-01T00:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 5467.6,
+       "upper": 5467.6,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 834.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 10.0282,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 1,
+         "RAID": 4
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-04-05T00:00:00.000Z"
+         },
+         {
+          "tf": "MN1",
+          "type": "RAID",
+          "at": "2026-04-01T00:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z",
+       "ids": [
+        "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 5160.4,
+       "upper": 5451.6,
+       "bounds_basis": "ORIGINAL",
+       "state": "TESTED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 850.2,
+       "contexts": [
+        {
+         "id": "EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z",
+         "relationships": [
+          "snr_opposing_kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z"
+         ]
+        },
+        {
+         "id": "EU50:MN1:bid:FVG:2025-02-01T00:00:00.000Z:",
+         "relationships": [
+          "kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z"
+         ]
+        }
+       ],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 10.2205,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 1,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "REJECTION",
+          "at": "2026-04-05T00:00:00.000Z"
+         },
+         {
+          "tf": "MN1",
+          "type": "REJECTION",
+          "at": "2026-04-01T00:00:00.000Z"
+         }
+        ]
+       }
+      }
+     ],
+     "at_price": [],
+     "eligible": {
+      "above": 1,
+      "below": 34,
+      "at_price": 0
+     },
+     "omitted": 29
+    },
+    "approach": {
+     "through": "2026-12-01T00:00:00.000Z",
+     "closes": "FALLING",
+     "bars_without_correction": 3,
+     "move": 298,
+     "move_atr_d1": 3.5823,
+     "window_bars": 6,
+     "overlapping_body_pairs": 3,
+     "contracting_ranges": 0,
+     "nearest_level_on_path": {
+      "id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+      "kind": "FRACTAL",
+      "distance": 102.2,
+      "at_price": false
+     },
+     "flag": "NOT_EVALUATED",
+     "thresholds": "NEEDS_SPECIFICATION"
+    },
+    "strong_fractals": {
+     "total": 15,
+     "by_flag": {
+      "VC_AT_FRACTAL": 15,
+      "RAIDED_PRIOR_FRACTAL": 4,
+      "BOTH": 4
+     },
+     "items": [
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z",
+       "price": 5375.5,
+       "confirmed_at": "2026-05-01T00:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2026-06-01T00:00:00.000Z:2026-02-01T00:00:00.000Z",
+         "lower": 5898.5,
+         "upper": 6093.7
+        }
+       ],
+       "raided_fractal_ids": []
+      },
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2025-05-01T00:00:00.000Z:3:low:2025-04-01T00:00:00.000Z",
+       "price": 4502.8,
+       "confirmed_at": "2025-06-01T00:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL",
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:MN1:bid:RB_TWO_CANDLE:2025-05-01T00:00:00.000Z:EU50:MN1:bid:FRACTAL:2024-12-01T00:00:00.000Z:3:low:2024-11-01T00:00:00.000Z",
+         "lower": 5200.1,
+         "upper": 5200.1
+        },
+        {
+         "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-09-01T00:00:00.000Z:2025-02-01T00:00:00.000Z",
+         "lower": 5160.4,
+         "upper": 5451.6
+        }
+       ],
+       "raided_fractal_ids": [
+        "EU50:MN1:bid:FRACTAL:2024-12-01T00:00:00.000Z:3:low:2024-11-01T00:00:00.000Z"
+       ]
+      },
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2024-12-01T00:00:00.000Z:3:low:2024-11-01T00:00:00.000Z",
+       "price": 4686.7,
+       "confirmed_at": "2025-01-01T00:00:00.000Z",
+       "state": "CONSUMED",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:MN1:bid:SNR_CLOSED_BREAK:2025-01-01T00:00:00.000Z:2024-09-01T00:00:00.000Z",
+         "lower": 4966.6,
+         "upper": 5008
+        }
+       ],
+       "raided_fractal_ids": []
+      }
+     ],
+     "significance": "NOT_EVALUATED"
+    },
+    "fractals_inside_kl": {
+     "total": 2,
+     "items": [
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2024-05-01T00:00:00.000Z:3:low:2024-04-01T00:00:00.000Z",
+       "kl_id": "EU50:MN1:bid:FVG:2024-03-01T00:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 4811,
+       "confirmed_at": "2024-06-01T00:00:00.000Z"
+      },
+      {
+       "id": "EU50:MN1:bid:FRACTAL:2024-02-01T00:00:00.000Z:3:low:2024-01-01T00:00:00.000Z",
+       "kl_id": "EU50:MN1:bid:FVG:2023-12-01T00:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 4379.3,
+       "confirmed_at": "2024-03-01T00:00:00.000Z"
+      }
+     ],
+     "idm_status": "SEE_ACTIVE_DR"
+    },
+    "recent_fractals": [
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2025-05-01T00:00:00.000Z:3:low:2025-04-01T00:00:00.000Z",
+      "polarity": "low",
+      "price": 4502.8,
+      "confirmed_at": "2025-06-01T00:00:00.000Z",
+      "relation": "LL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2025-05-01T00:00:00.000Z:3:low:2025-04-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z",
+      "polarity": "high",
+      "price": 5467.6,
+      "confirmed_at": "2025-07-01T00:00:00.000Z",
+      "relation": "LH",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2025-06-01T00:00:00.000Z:3:high:2025-05-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2025-09-01T00:00:00.000Z:3:low:2025-08-01T00:00:00.000Z",
+      "polarity": "low",
+      "price": 5153.2,
+      "confirmed_at": "2025-10-01T00:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2025-09-01T00:00:00.000Z:3:low:2025-08-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+      "polarity": "high",
+      "price": 6199.6,
+      "confirmed_at": "2026-04-01T00:00:00.000Z",
+      "relation": "HH",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z",
+      "polarity": "low",
+      "price": 5375.5,
+      "confirmed_at": "2026-05-01T00:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2026-04-01T00:00:00.000Z:3:low:2026-03-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z",
+      "polarity": "high",
+      "price": 6579.5,
+      "confirmed_at": "2026-10-01T00:00:00.000Z",
+      "relation": "HH",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:MN1:bid:FRACTAL:2026-09-01T00:00:00.000Z:3:high:2026-08-01T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     }
+    ],
+    "findings_by_kind": {
+     "FRACTAL": 22,
+     "FVG": 9,
+     "RAID": 13,
+     "RB_TWO_CANDLE": 2,
+     "SNR_CLOSED_BREAK": 18,
+     "FRACTAL_INSIDE_POI": 2
+    },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=MN1&limit=50&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=MN1&limit=200&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=MN1&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
     }
    },
    "W1": {
@@ -343,17 +1535,601 @@
       "close": 6285.3
      }
     ],
-    "dealing_range": null,
-    "levels": null,
-    "approach": null,
-    "strong_fractals": null,
-    "fractals_inside_kl": null,
-    "recent_fractals": null,
-    "findings_by_kind": null,
+    "dealing_range": {
+     "active_dr": null,
+     "selection_status": "AMBIGUOUS",
+     "balance_status": null,
+     "balanced_at": null,
+     "htf_priority": false,
+     "status": "AMBIGUOUS",
+     "current": null,
+     "current_h4_position": null,
+     "reference": {
+      "price": 6285.3,
+      "at": "2026-12-27T00:00:00.000Z",
+      "basis": "LAST_CLOSED_OWN_TF"
+     },
+     "premium_discount": null
+    },
+    "levels": {
+     "above": [
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-06-21T00:00:00.000Z:3:high:2026-06-14T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-06-21T00:00:00.000Z:3:high:2026-06-14T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6344.4,
+       "upper": 6344.4,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 42.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-06-21T00:00:00.000Z:3:high:2026-06-14T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.5121,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 6,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-22T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-10-04T00:00:00.000Z:3:high:2026-09-27T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-10-04T00:00:00.000Z:3:high:2026-09-27T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6375,
+       "upper": 6375,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 73.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-10-04T00:00:00.000Z:3:high:2026-09-27T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.88,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-22T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:low:2026-08-16T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:low:2026-08-16T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6405.4,
+       "upper": 6405.4,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 103.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-08-23T00:00:00.000Z:3:low:2026-08-16T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.2454,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 1,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "RAID",
+          "at": "2026-11-22T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "RAID",
+          "at": "2026-11-16T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-07-12T00:00:00.000Z:3:high:2026-07-05T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-07-12T00:00:00.000Z:3:high:2026-07-05T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6430.3,
+       "upper": 6430.3,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 128.5,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-07-12T00:00:00.000Z:3:high:2026-07-05T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.5447,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "RAID",
+          "at": "2026-11-15T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "RAID",
+          "at": "2026-11-12T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6430.5,
+       "upper": 6430.5,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 128.7,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.5471,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      }
+     ],
+     "below": [
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6246.7,
+       "upper": 6246.7,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 55.1,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.6624,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 1,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-28T10:00:00.000Z"
+         },
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-27T00:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-22T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-22T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6199.6,
+       "upper": 6199.6,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 102.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-22T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.2286,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 5,
+         "RAID": 13
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-27T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-23T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-09-20T00:00:00.000Z:3:low:2026-09-13T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-09-20T00:00:00.000Z:3:low:2026-09-13T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6193.2,
+       "upper": 6193.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 108.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-09-20T00:00:00.000Z:3:low:2026-09-13T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.3055,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 7
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-27T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-22T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-06-28T00:00:00.000Z:3:low:2026-06-21T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:FRACTAL:2026-06-28T00:00:00.000Z:3:low:2026-06-21T00:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6179.1,
+       "upper": 6179.1,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 122.7,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-06-28T00:00:00.000Z:3:low:2026-06-21T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.475,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 9
+        },
+        "last": [
+         {
+          "tf": "W1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-27T00:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-22T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z",
+       "ids": [
+        "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 6111.1,
+       "upper": 6178.9,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 122.9,
+       "contexts": [
+        {
+         "id": "EU50:MN1:bid:FRACTAL:2026-03-01T00:00:00.000Z:3:high:2026-02-01T00:00:00.000Z",
+         "relationships": [
+          "snr_opposing_kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z"
+         ]
+        }
+       ],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 1.4774,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      }
+     ],
+     "at_price": [],
+     "eligible": {
+      "above": 8,
+      "below": 60,
+      "at_price": 0
+     },
+     "omitted": 58
+    },
+    "approach": {
+     "through": "2026-12-27T00:00:00.000Z",
+     "closes": "RISING",
+     "bars_without_correction": 2,
+     "move": 217.8,
+     "move_atr_d1": 2.6182,
+     "window_bars": 6,
+     "overlapping_body_pairs": 3,
+     "contracting_ranges": 2,
+     "nearest_level_on_path": {
+      "id": "EU50:W1:bid:FRACTAL:2026-06-21T00:00:00.000Z:3:high:2026-06-14T00:00:00.000Z",
+      "kind": "FRACTAL",
+      "distance": 42.6,
+      "at_price": false
+     },
+     "flag": "NOT_EVALUATED",
+     "thresholds": "NEEDS_SPECIFICATION"
+    },
+    "strong_fractals": {
+     "total": 51,
+     "by_flag": {
+      "VC_AT_FRACTAL": 45,
+      "RAIDED_PRIOR_FRACTAL": 21,
+      "BOTH": 15
+     },
+     "items": [
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+       "price": 5939.8,
+       "confirmed_at": "2026-12-27T00:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:W1:bid:SNR_CLOSED_BREAK:2026-12-20T00:00:00.000Z:2026-11-29T00:00:00.000Z",
+         "lower": 6111.1,
+         "upper": 6178.9
+        }
+       ],
+       "raided_fractal_ids": []
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-11-22T00:00:00.000Z:3:low:2026-11-15T00:00:00.000Z",
+       "price": 5868.8,
+       "confirmed_at": "2026-11-29T00:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [],
+       "raided_fractal_ids": [
+        "EU50:W1:bid:FRACTAL:2026-06-14T00:00:00.000Z:3:low:2026-06-07T00:00:00.000Z",
+        "EU50:W1:bid:FRACTAL:2026-10-25T00:00:00.000Z:3:low:2026-10-18T00:00:00.000Z"
+       ]
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z",
+       "price": 6430.5,
+       "confirmed_at": "2026-11-22T00:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [],
+       "raided_fractal_ids": [
+        "EU50:W1:bid:FRACTAL:2026-10-04T00:00:00.000Z:3:high:2026-09-27T00:00:00.000Z"
+       ]
+      }
+     ],
+     "significance": "NOT_EVALUATED"
+    },
+    "fractals_inside_kl": {
+     "total": 3,
+     "items": [
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-07-26T00:00:00.000Z:3:low:2026-07-19T00:00:00.000Z",
+       "kl_id": "EU50:MN1:bid:FVG:2026-07-01T00:00:00.000Z:",
+       "tf_relation": "X-1",
+       "price": 6177.4,
+       "confirmed_at": "2026-08-02T00:00:00.000Z"
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2026-01-25T00:00:00.000Z:3:low:2026-01-18T00:00:00.000Z",
+       "kl_id": "EU50:W1:bid:FVG:2026-01-04T00:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 5822,
+       "confirmed_at": "2026-02-01T00:00:00.000Z"
+      },
+      {
+       "id": "EU50:W1:bid:FRACTAL:2025-02-09T00:00:00.000Z:3:low:2025-02-02T00:00:00.000Z",
+       "kl_id": "EU50:W1:bid:FVG:2025-01-19T00:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 5101,
+       "confirmed_at": "2025-02-16T00:00:00.000Z"
+      }
+     ],
+     "idm_status": "SEE_ACTIVE_DR"
+    },
+    "recent_fractals": [
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-10-11T00:00:00.000Z:3:low:2026-10-04T00:00:00.000Z",
+      "polarity": "low",
+      "price": 6089.6,
+      "confirmed_at": "2026-10-18T00:00:00.000Z",
+      "relation": "LL",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-10-11T00:00:00.000Z:3:low:2026-10-04T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-10-25T00:00:00.000Z:3:low:2026-10-18T00:00:00.000Z",
+      "polarity": "low",
+      "price": 6019.3,
+      "confirmed_at": "2026-11-01T00:00:00.000Z",
+      "relation": "LL",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-10-25T00:00:00.000Z:3:low:2026-10-18T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z",
+      "polarity": "high",
+      "price": 6430.5,
+      "confirmed_at": "2026-11-22T00:00:00.000Z",
+      "relation": "HH",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-11-15T00:00:00.000Z:3:high:2026-11-08T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-11-22T00:00:00.000Z:3:low:2026-11-15T00:00:00.000Z",
+      "polarity": "low",
+      "price": 5868.8,
+      "confirmed_at": "2026-11-29T00:00:00.000Z",
+      "relation": "LL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-11-22T00:00:00.000Z:3:low:2026-11-15T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z",
+      "polarity": "high",
+      "price": 6246.7,
+      "confirmed_at": "2026-12-20T00:00:00.000Z",
+      "relation": "LH",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-12-13T00:00:00.000Z:3:high:2026-12-06T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z",
+      "polarity": "low",
+      "price": 5939.8,
+      "confirmed_at": "2026-12-27T00:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:W1:bid:FRACTAL:2026-12-20T00:00:00.000Z:3:low:2026-12-13T00:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     }
+    ],
+    "findings_by_kind": {
+     "FRACTAL": 57,
+     "FVG": 16,
+     "RAID": 46,
+     "RB_TWO_CANDLE": 8,
+     "SNR_CLOSED_BREAK": 48,
+     "FRACTAL_INSIDE_POI": 3
+    },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=W1&limit=50&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=W1&limit=200&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=W1&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
     }
    },
    "D1": {
@@ -466,17 +2242,617 @@
       "close": 6292.7
      }
     ],
-    "dealing_range": null,
-    "levels": null,
-    "approach": null,
-    "strong_fractals": null,
-    "fractals_inside_kl": null,
-    "recent_fractals": null,
-    "findings_by_kind": null,
+    "dealing_range": {
+     "active_dr": null,
+     "selection_status": "AWAITING_CONFIRMED_PAIR",
+     "balance_status": null,
+     "balanced_at": null,
+     "htf_priority": false,
+     "status": "AWAITING_CONFIRMED_PAIR",
+     "current": null,
+     "current_h4_position": null,
+     "reference": {
+      "price": 6292.7,
+      "at": "2026-12-29T22:00:00.000Z",
+      "basis": "LAST_CLOSED_OWN_TF"
+     },
+     "premium_discount": null
+    },
+    "levels": {
+     "above": [
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-10-06T21:00:00.000Z:3:high:2026-10-05T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-10-06T21:00:00.000Z:3:high:2026-10-05T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6310.2,
+       "upper": 6310.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 8.4,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-10-06T21:00:00.000Z:3:high:2026-10-05T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.101,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 1
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-11-05T22:00:00.000Z:3:high:2026-11-04T22:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-11-05T22:00:00.000Z:3:high:2026-11-04T22:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6318,
+       "upper": 6318,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 16.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-11-05T22:00:00.000Z:3:high:2026-11-04T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1947,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 1
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FVG:2026-11-16T22:00:00.000Z:",
+       "ids": [
+        "EU50:D1:bid:FVG:2026-11-16T22:00:00.000Z:"
+       ],
+       "kind": "FVG",
+       "lower": 6325.6,
+       "upper": 6370.5,
+       "bounds_basis": "FVG_REMAINING",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": "PARTIAL",
+       "distance": 23.8,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FVG:2026-11-16T22:00:00.000Z:&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.2861,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "REJECTION",
+          "at": "2026-12-30T18:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-07-22T21:00:00.000Z:3:high:2026-07-21T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-07-22T21:00:00.000Z:3:high:2026-07-21T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6328.1,
+       "upper": 6328.1,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 26.3,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-07-22T21:00:00.000Z:3:high:2026-07-21T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.3162,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 1,
+         "REJECTION": 0,
+         "ACCEPTANCE": 8,
+         "RAID": 9
+        },
+        "last": [
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-09-02T21:00:00.000Z:3:low:2026-09-01T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-09-02T21:00:00.000Z:3:low:2026-09-01T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6329.3,
+       "upper": 6329.3,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 27.5,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-09-02T21:00:00.000Z:3:low:2026-09-01T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.3306,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 7,
+         "RAID": 8
+        },
+        "last": [
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-11-16T22:00:00.000Z"
+         }
+        ]
+       }
+      }
+     ],
+     "below": [
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-07-16T21:00:00.000Z:3:high:2026-07-15T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-07-16T21:00:00.000Z:3:high:2026-07-15T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6296.9,
+       "upper": 6296.9,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 4.9,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-07-16T21:00:00.000Z:3:high:2026-07-15T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.0589,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 19,
+         "RAID": 6
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T02:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-29T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-06-15T21:00:00.000Z:3:high:2026-06-14T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-06-15T21:00:00.000Z:3:high:2026-06-14T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6293.2,
+       "upper": 6293.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 8.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-06-15T21:00:00.000Z:3:high:2026-06-14T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1034,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 27,
+         "RAID": 11
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T02:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-29T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-07-12T21:00:00.000Z:3:high:2026-07-09T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-07-12T21:00:00.000Z:3:high:2026-07-09T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6292.2,
+       "upper": 6292.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 9.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-07-12T21:00:00.000Z:3:high:2026-07-09T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1154,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 18,
+         "RAID": 11
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T02:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "RAID",
+          "at": "2026-12-29T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-09-28T21:00:00.000Z:3:low:2026-09-27T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-09-28T21:00:00.000Z:3:low:2026-09-27T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6285.7,
+       "upper": 6285.7,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 16.1,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-09-28T21:00:00.000Z:3:low:2026-09-27T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1935,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 5,
+         "RAID": 2
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-28T18:00:00.000Z"
+         },
+         {
+          "tf": "D1",
+          "type": "RAID",
+          "at": "2026-12-24T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-07-02T21:00:00.000Z:3:low:2026-07-01T21:00:00.000Z",
+       "ids": [
+        "EU50:D1:bid:FRACTAL:2026-07-02T21:00:00.000Z:3:low:2026-07-01T21:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6261.2,
+       "upper": 6261.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 40.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-07-02T21:00:00.000Z:3:low:2026-07-01T21:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.4881,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 24,
+         "RAID": 13
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-28T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-28T10:00:00.000Z"
+         }
+        ]
+       }
+      }
+     ],
+     "at_price": [],
+     "eligible": {
+      "above": 24,
+      "below": 89,
+      "at_price": 0
+     },
+     "omitted": 103
+    },
+    "approach": {
+     "through": "2026-12-29T22:00:00.000Z",
+     "closes": "FALLING",
+     "bars_without_correction": 1,
+     "move": 8.6,
+     "move_atr_d1": 0.1034,
+     "window_bars": 6,
+     "overlapping_body_pairs": 3,
+     "contracting_ranges": 1,
+     "nearest_level_on_path": {
+      "id": "EU50:D1:bid:FRACTAL:2026-07-16T21:00:00.000Z:3:high:2026-07-15T21:00:00.000Z",
+      "kind": "FRACTAL",
+      "distance": 4.9,
+      "at_price": false
+     },
+     "flag": "NOT_EVALUATED",
+     "thresholds": "NEEDS_SPECIFICATION"
+    },
+    "strong_fractals": {
+     "total": 76,
+     "by_flag": {
+      "VC_AT_FRACTAL": 73,
+      "RAIDED_PRIOR_FRACTAL": 38,
+      "BOTH": 35
+     },
+     "items": [
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z",
+       "price": 5939.8,
+       "confirmed_at": "2026-12-17T22:00:00.000Z",
+       "state": "UNVERIFIED",
+       "flags": [
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [],
+       "raided_fractal_ids": [
+        "EU50:D1:bid:FRACTAL:2026-12-13T22:00:00.000Z:3:low:2026-12-10T22:00:00.000Z"
+       ]
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-12-14T22:00:00.000Z:3:high:2026-12-13T22:00:00.000Z",
+       "price": 6108.7,
+       "confirmed_at": "2026-12-15T22:00:00.000Z",
+       "state": "UNVERIFIED",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:D1:bid:SNR_CLOSED_BREAK:2026-12-13T22:00:00.000Z:2026-12-09T22:00:00.000Z",
+         "lower": 6059.9,
+         "upper": 6225.2
+        }
+       ],
+       "raided_fractal_ids": []
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-12-13T22:00:00.000Z:3:low:2026-12-10T22:00:00.000Z",
+       "price": 5954.9,
+       "confirmed_at": "2026-12-14T22:00:00.000Z",
+       "state": "UNVERIFIED",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:D1:bid:SNR_CLOSED_BREAK:2026-12-22T22:00:00.000Z:2026-12-08T22:00:00.000Z",
+         "lower": 6204.6,
+         "upper": 6221.9
+        },
+        {
+         "id": "EU50:D1:bid:SNR_CLOSED_BREAK:2026-12-17T22:00:00.000Z:2026-12-10T22:00:00.000Z",
+         "lower": 6062.9,
+         "upper": 6067.5
+        }
+       ],
+       "raided_fractal_ids": []
+      }
+     ],
+     "significance": "NOT_EVALUATED"
+    },
+    "fractals_inside_kl": {
+     "total": 13,
+     "items": [
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-12-14T22:00:00.000Z:3:high:2026-12-13T22:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FVG:2026-12-10T22:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 6108.7,
+       "confirmed_at": "2026-12-15T22:00:00.000Z"
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-12-07T22:00:00.000Z:3:low:2026-12-06T22:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FVG:2026-12-02T22:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 6154.1,
+       "confirmed_at": "2026-12-08T22:00:00.000Z"
+      },
+      {
+       "id": "EU50:D1:bid:FRACTAL:2026-11-24T22:00:00.000Z:3:high:2026-11-23T22:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FVG:2026-11-19T22:00:00.000Z:",
+       "tf_relation": "X",
+       "price": 6099.4,
+       "confirmed_at": "2026-11-25T22:00:00.000Z"
+      }
+     ],
+     "idm_status": "SEE_ACTIVE_DR"
+    },
+    "recent_fractals": [
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-07T22:00:00.000Z:3:low:2026-12-06T22:00:00.000Z",
+      "polarity": "low",
+      "price": 6154.1,
+      "confirmed_at": "2026-12-08T22:00:00.000Z",
+      "relation": "HL",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-07T22:00:00.000Z:3:low:2026-12-06T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-08T22:00:00.000Z:3:high:2026-12-07T22:00:00.000Z",
+      "polarity": "high",
+      "price": 6246.7,
+      "confirmed_at": "2026-12-09T22:00:00.000Z",
+      "relation": "HH",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-08T22:00:00.000Z:3:high:2026-12-07T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:high:2026-12-09T22:00:00.000Z",
+      "polarity": "high",
+      "price": 6240.2,
+      "confirmed_at": "2026-12-11T22:00:00.000Z",
+      "relation": "LH",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-10T22:00:00.000Z:3:high:2026-12-09T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-13T22:00:00.000Z:3:low:2026-12-10T22:00:00.000Z",
+      "polarity": "low",
+      "price": 5954.9,
+      "confirmed_at": "2026-12-14T22:00:00.000Z",
+      "relation": "LL",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-13T22:00:00.000Z:3:low:2026-12-10T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-14T22:00:00.000Z:3:high:2026-12-13T22:00:00.000Z",
+      "polarity": "high",
+      "price": 6108.7,
+      "confirmed_at": "2026-12-15T22:00:00.000Z",
+      "relation": "LH",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-14T22:00:00.000Z:3:high:2026-12-13T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z",
+      "polarity": "low",
+      "price": 5939.8,
+      "confirmed_at": "2026-12-17T22:00:00.000Z",
+      "relation": "LL",
+      "state": "UNVERIFIED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:D1:bid:FRACTAL:2026-12-16T22:00:00.000Z:3:low:2026-12-15T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     }
+    ],
+    "findings_by_kind": {
+     "FRACTAL": 89,
+     "FVG": 38,
+     "RAID": 70,
+     "TOUCH": 2,
+     "RB_TWO_CANDLE": 18,
+     "SNR_CLOSED_BREAK": 78,
+     "FRACTAL_INSIDE_POI": 13
+    },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=D1&limit=50&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=D1&limit=200&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=D1&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
     }
    },
    "H4": {
@@ -487,25 +2863,9 @@
      "SESSION_COVERAGE_NOT_INDEPENDENTLY_VERIFIED",
      "GAP_BOUNDARY_NO_PATTERN_STITCHING"
     ],
-    "last_closed_at": "2026-12-30T10:00:00.000Z",
+    "last_closed_at": "2026-12-30T18:00:00.000Z",
     "closed_candles": 239,
     "last_closed_candles": [
-     {
-      "time": "2026-12-28T10:00:00.000Z",
-      "closed_at": "2026-12-28T14:00:00.000Z",
-      "open": 6254.5,
-      "high": 6260.9,
-      "low": 6248.4,
-      "close": 6260.9
-     },
-     {
-      "time": "2026-12-28T14:00:00.000Z",
-      "closed_at": "2026-12-28T18:00:00.000Z",
-      "open": 6260.9,
-      "high": 6295.6,
-      "low": 6257.9,
-      "close": 6286.6
-     },
      {
       "time": "2026-12-28T18:00:00.000Z",
       "closed_at": "2026-12-28T22:00:00.000Z",
@@ -585,19 +2945,611 @@
       "high": 6323,
       "low": 6300,
       "close": 6320
+     },
+     {
+      "time": "2026-12-30T10:00:00.000Z",
+      "closed_at": "2026-12-30T14:00:00.000Z",
+      "open": 6319,
+      "high": 6320,
+      "low": 6303.6,
+      "close": 6317.6
+     },
+     {
+      "time": "2026-12-30T14:00:00.000Z",
+      "closed_at": "2026-12-30T18:00:00.000Z",
+      "open": 6318.6,
+      "high": 6325.6,
+      "low": 6301.8,
+      "close": 6301.8
      }
     ],
-    "dealing_range": null,
-    "levels": null,
-    "approach": null,
-    "strong_fractals": null,
-    "fractals_inside_kl": null,
-    "recent_fractals": null,
-    "findings_by_kind": null,
+    "dealing_range": {
+     "active_dr": null,
+     "selection_status": "AMBIGUOUS",
+     "balance_status": null,
+     "balanced_at": null,
+     "htf_priority": false,
+     "status": "AMBIGUOUS",
+     "current": null,
+     "current_h4_position": null,
+     "reference": {
+      "price": 6301.8,
+      "at": "2026-12-30T18:00:00.000Z",
+      "basis": "LAST_CLOSED_OWN_TF"
+     },
+     "premium_discount": null
+    },
+    "levels": {
+     "above": [
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6305.4,
+       "upper": 6305.4,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 3.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.0433,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 2
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6313.2,
+       "upper": 6313.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 11.4,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.137,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 2,
+         "RAID": 1
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-11-05T02:00:00.000Z:3:high:2026-11-04T22:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-11-05T02:00:00.000Z:3:high:2026-11-04T22:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6316.5,
+       "upper": 6316.5,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 14.7,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-11-05T02:00:00.000Z:3:high:2026-11-04T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1767,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 5
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-11-05T10:00:00.000Z:3:high:2026-11-05T06:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-11-05T10:00:00.000Z:3:high:2026-11-05T06:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6318,
+       "upper": 6318,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 16.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-11-05T10:00:00.000Z:3:high:2026-11-05T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1947,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 4,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T18:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "ACCEPTANCE",
+          "at": "2026-12-30T14:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6323,
+       "upper": 6323,
+       "bounds_basis": "ORIGINAL",
+       "state": "CONSUMED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 21.2,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.2549,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 1
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T18:00:00.000Z"
+         }
+        ]
+       }
+      }
+     ],
+     "below": [
+      {
+       "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 6287.6,
+       "upper": 6301.3,
+       "bounds_basis": "ORIGINAL",
+       "state": "TESTED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 0.5,
+       "contexts": [
+        {
+         "id": "EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z",
+         "relationships": [
+          "snr_opposing_kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z"
+         ]
+        },
+        {
+         "id": "EU50:H4:bid:FVG:2026-12-28T22:00:00.000Z:",
+         "relationships": [
+          "kl_id"
+         ],
+         "evidence_ids": [
+          "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z"
+         ]
+        }
+       ],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.006,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 1,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "REJECTION",
+          "at": "2026-12-30T10:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FVG:2026-12-30T02:00:00.000Z:",
+       "ids": [
+        "EU50:H4:bid:FVG:2026-12-30T02:00:00.000Z:"
+       ],
+       "kind": "FVG",
+       "lower": 6299.5,
+       "upper": 6299.7,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": "UNTOUCHED",
+       "distance": 2.1,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FVG:2026-12-30T02:00:00.000Z:&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.0252,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      },
+      {
+       "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-29T22:00:00.000Z:2026-12-29T14:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-29T22:00:00.000Z:2026-12-29T14:00:00.000Z"
+       ],
+       "kind": "SNR_CLOSED_BREAK",
+       "lower": 6291.4,
+       "upper": 6297.5,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 4.3,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-29T22:00:00.000Z:2026-12-29T14:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.0517,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6290.8,
+       "upper": 6290.8,
+       "bounds_basis": "ORIGINAL",
+       "state": "UNVERIFIED",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 11,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1322,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 3,
+         "RAID": 3
+        },
+        "last": [
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-30T02:00:00.000Z"
+         },
+         {
+          "tf": "H4",
+          "type": "RAID",
+          "at": "2026-12-29T22:00:00.000Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z",
+       "ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z"
+       ],
+       "kind": "FRACTAL",
+       "lower": 6290.2,
+       "upper": 6290.2,
+       "bounds_basis": "ORIGINAL",
+       "state": "ACTIVE",
+       "formation_status": "CONFIRMED",
+       "fill": null,
+       "distance": 11.6,
+       "contexts": [],
+       "urls": [
+        "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+       ],
+       "distance_atr_d1": 0.1394,
+       "nested_in": [],
+       "kl_events": {
+        "bounds_basis": "ORIGINAL",
+        "own_tf_counts": {
+         "TOUCH": 0,
+         "REJECTION": 0,
+         "ACCEPTANCE": 0,
+         "RAID": 0
+        },
+        "last": []
+       }
+      }
+     ],
+     "at_price": [],
+     "eligible": {
+      "above": 26,
+      "below": 93,
+      "at_price": 0
+     },
+     "omitted": 109
+    },
+    "approach": {
+     "through": "2026-12-30T18:00:00.000Z",
+     "closes": "FALLING",
+     "bars_without_correction": 2,
+     "move": 18.2,
+     "move_atr_d1": 0.2188,
+     "window_bars": 6,
+     "overlapping_body_pairs": 5,
+     "contracting_ranges": 0,
+     "nearest_level_on_path": {
+      "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-30T02:00:00.000Z:2026-12-28T18:00:00.000Z",
+      "kind": "SNR_CLOSED_BREAK",
+      "distance": 0.5,
+      "at_price": false
+     },
+     "flag": "NOT_EVALUATED",
+     "thresholds": "NEEDS_SPECIFICATION"
+    },
+    "strong_fractals": {
+     "total": 68,
+     "by_flag": {
+      "VC_AT_FRACTAL": 62,
+      "RAIDED_PRIOR_FRACTAL": 23,
+      "BOTH": 17
+     },
+     "items": [
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z",
+       "price": 6323,
+       "confirmed_at": "2026-12-30T14:00:00.000Z",
+       "state": "CONSUMED",
+       "flags": [
+        "RAIDED_PRIOR_FRACTAL"
+       ],
+       "vc": [],
+       "raided_fractal_ids": [
+        "EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z",
+        "EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z"
+       ]
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z",
+       "price": 6290.2,
+       "confirmed_at": "2026-12-30T06:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-29T22:00:00.000Z:2026-12-29T14:00:00.000Z",
+         "lower": 6291.4,
+         "upper": 6297.5
+        }
+       ],
+       "raided_fractal_ids": []
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-29T14:00:00.000Z:3:low:2026-12-29T10:00:00.000Z",
+       "price": 6288.1,
+       "confirmed_at": "2026-12-29T18:00:00.000Z",
+       "state": "ACTIVE",
+       "flags": [
+        "VC_AT_FRACTAL"
+       ],
+       "vc": [
+        {
+         "id": "EU50:H4:bid:SNR_CLOSED_BREAK:2026-12-29T22:00:00.000Z:2026-12-29T14:00:00.000Z",
+         "lower": 6291.4,
+         "upper": 6297.5
+        }
+       ],
+       "raided_fractal_ids": []
+      }
+     ],
+     "significance": "NOT_EVALUATED"
+    },
+    "fractals_inside_kl": {
+     "total": 24,
+     "items": [
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-24T18:00:00.000Z:3:high:2026-12-24T14:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FVG:2026-11-17T22:00:00.000Z:",
+       "tf_relation": "X-1",
+       "price": 6290.8,
+       "confirmed_at": "2026-12-24T22:00:00.000Z"
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-24T02:00:00.000Z:3:high:2026-12-23T22:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FVG:2026-11-17T22:00:00.000Z:",
+       "tf_relation": "X-1",
+       "price": 6269.8,
+       "confirmed_at": "2026-12-24T06:00:00.000Z"
+      },
+      {
+       "id": "EU50:H4:bid:FRACTAL:2026-12-22T14:00:00.000Z:3:low:2026-12-22T10:00:00.000Z",
+       "kl_id": "EU50:D1:bid:FRACTAL:2026-12-07T22:00:00.000Z:3:low:2026-12-06T22:00:00.000Z",
+       "tf_relation": "X-1",
+       "price": 6154.1,
+       "confirmed_at": "2026-12-22T18:00:00.000Z"
+      }
+     ],
+     "idm_status": "SEE_ACTIVE_DR"
+    },
+    "recent_fractals": [
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-28T10:00:00.000Z:3:low:2026-12-28T06:00:00.000Z",
+      "polarity": "low",
+      "price": 6236.2,
+      "confirmed_at": "2026-12-28T14:00:00.000Z",
+      "relation": "FIRST_OBSERVED",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-28T10:00:00.000Z:3:low:2026-12-28T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z",
+      "polarity": "high",
+      "price": 6313.2,
+      "confirmed_at": "2026-12-29T14:00:00.000Z",
+      "relation": "FIRST_OBSERVED",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-29T10:00:00.000Z:3:high:2026-12-29T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-29T14:00:00.000Z:3:low:2026-12-29T10:00:00.000Z",
+      "polarity": "low",
+      "price": 6288.1,
+      "confirmed_at": "2026-12-29T18:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-29T14:00:00.000Z:3:low:2026-12-29T10:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z",
+      "polarity": "high",
+      "price": 6305.4,
+      "confirmed_at": "2026-12-29T22:00:00.000Z",
+      "relation": "LH",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-29T18:00:00.000Z:3:high:2026-12-29T14:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z",
+      "polarity": "low",
+      "price": 6290.2,
+      "confirmed_at": "2026-12-30T06:00:00.000Z",
+      "relation": "HL",
+      "state": "ACTIVE",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-30T02:00:00.000Z:3:low:2026-12-29T22:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     },
+     {
+      "id": "EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z",
+      "polarity": "high",
+      "price": 6323,
+      "confirmed_at": "2026-12-30T14:00:00.000Z",
+      "relation": "HH",
+      "state": "CONSUMED",
+      "url": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&id=EU50:H4:bid:FRACTAL:2026-12-30T10:00:00.000Z:3:high:2026-12-30T06:00:00.000Z&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
+     }
+    ],
+    "findings_by_kind": {
+     "FRACTAL": 93,
+     "FVG": 60,
+     "RAID": 53,
+     "RB_TWO_CANDLE": 16,
+     "SNR_CLOSED_BREAK": 63,
+     "FRACTAL_INSIDE_POI": 24
+    },
     "links": {
-     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4"
+     "evidence": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=H4&limit=50&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "candles": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=H4&limit=200&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+     "structure": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=structure&timeframe=H4&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f"
     }
    }
   },
@@ -607,7 +3559,7 @@
    "all_findings_via": "links.evidence_all"
   },
   "omitted": {
-   "levels": 0,
+   "levels": 299,
    "levels_size_trimmed": 0,
    "fact_details_size_trimmed": [],
    "findings_not_listed": "ALL_FINDINGS_PAGINATED_VIA_LINKS"
@@ -624,18 +3576,18 @@
    "independent_ohlc_price_validation": "NOT_AVAILABLE"
   },
   "links": {
-   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=H1&as_of=2026-12-30T12:45:14.831Z",
-   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=H1&as_of=2026-12-30T12:45:14.831Z",
+   "candles_h1": "https://capitalive.vercel.app/api/pa-candles?symbol=EU50&side=bid&grid=ny&timeframe=H1&as_of=2026-12-30T20:12:02.924Z",
+   "evidence_h1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&timeframe=H1&as_of=2026-12-30T20:12:02.924Z",
    "self": "https://capitalive.vercel.app/api/brief?symbol=EU50&side=bid&grid=ny",
    "desk_report": "https://capitalive.vercel.app/api/desk-report?symbol=EU50&side=bid&grid=ny",
    "market_context": "https://capitalive.vercel.app/api/desk-report?symbol=EU50&side=bid&grid=ny&view=market-context",
-   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&limit=50&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
-   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=5359325debd8b0db58cd618a9e5b347901bd994c11f1e55d7c3af38b788a1ec4",
+   "evidence_all": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&limit=50&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_idm_mn1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=MN1&section=idm&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_idm_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=W1&section=idm&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_idm_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=D1&section=idm&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_idm_h4": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=H4&section=idm&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_events_d1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=D1&section=kl_events&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
+   "thesis_events_w1": "https://capitalive.vercel.app/api/pa-evidence?symbol=EU50&side=bid&grid=ny&view=thesis&timeframe=W1&section=kl_events&snapshot_sha256=5b21dce88a1580fadad736fe9cbc1e90e8776e275d8eddc27dd56fce10eaa96f",
    "docs": "https://capitalive.vercel.app/llms.txt"
   },
   "trading_enabled": false
